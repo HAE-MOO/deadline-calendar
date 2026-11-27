@@ -457,7 +457,12 @@ def main():
             f.write(build_index(names, rates, today))
         with open("sitemap.xml", "w", encoding="utf-8") as f:
             f.write(build_sitemap(names, today))
-        print("목록 페이지·sitemap.xml 생성")
+        # 블로그 자동화가 읽어 가는 링크 목록 (종목명 → 페이지 주소)
+        links = [{"name": n, "grade": rates[n]["grade"],
+                  "url": f"{SITE}/qual/{urllib.parse.quote(n)}/"} for n in names]
+        with open(os.path.join(a.out, "links.json"), "w", encoding="utf-8") as f:
+            json.dump({"updated": today, "items": links}, f, ensure_ascii=False, indent=1)
+        print("목록 페이지·sitemap.xml·links.json 생성")
 
 
 if __name__ == "__main__":
