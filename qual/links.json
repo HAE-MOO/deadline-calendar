@@ -2,6 +2,32 @@
  "updated": "2026-11-28",
  "items": [
   {
+   "name": "컴퓨터활용능력1급",
+   "grade": "대한상공회의소",
+   "aliases": [
+    "컴활1급",
+    "컴활 1급"
+   ],
+   "loose_aliases": [
+    "컴활",
+    "컴퓨터활용능력"
+   ],
+   "url": "https://ddaynote.com/qual/%EC%BB%B4%ED%93%A8%ED%84%B0%ED%99%9C%EC%9A%A9%EB%8A%A5%EB%A0%A51%EA%B8%89/"
+  },
+  {
+   "name": "컴퓨터활용능력2급",
+   "grade": "대한상공회의소",
+   "aliases": [
+    "컴활2급",
+    "컴활 2급"
+   ],
+   "loose_aliases": [
+    "컴활",
+    "컴퓨터활용능력"
+   ],
+   "url": "https://ddaynote.com/qual/%EC%BB%B4%ED%93%A8%ED%84%B0%ED%99%9C%EC%9A%A9%EB%8A%A5%EB%A0%A52%EA%B8%89/"
+  },
+  {
    "name": "지게차운전기능사",
    "grade": "기능사",
    "url": "https://ddaynote.com/qual/%EC%A7%80%EA%B2%8C%EC%B0%A8%EC%9A%B4%EC%A0%84%EA%B8%B0%EB%8A%A5%EC%82%AC/"
