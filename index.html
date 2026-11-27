@@ -48,6 +48,9 @@
   .more { display:block; width:100%; margin-top:6px; padding:9px; border:none; background:var(--card); border-radius:10px; color:var(--navy); font-weight:700; font-size:13.5px; cursor:pointer; font-family:inherit; }
   @media (min-width: 980px) { .wrap { max-width: 1180px; } .grid { grid-template-columns: repeat(3, 1fr); align-items:start; } }
   .about h2 { font-size:15px; margin:30px 0 6px; } .about p { font-size:14px; line-height:1.7; color:var(--text); margin:0; }
+  .grp { margin-top:6px; border:none; background:none; padding:0; color:var(--sub); font-size:12.5px; font-weight:700; cursor:pointer; font-family:inherit; text-decoration:underline; }
+  .item .sub { margin-top:6px; font-size:12.5px; color:var(--sub); line-height:1.7; }
+  .item .sub span { color:#b3b8c5; }
   footer { margin-top:30px; font-size:12.5px; color:var(--sub); line-height:1.7; border-top:1px solid var(--line); padding-top:14px; }
 </style>
 </head>
@@ -81,7 +84,22 @@ const GROUPS = [
   {key: "aid",  title: "💰 지원금·청년 정책", cats: ["생활 지원", "청년 정책"], color: "#f2a900"},
 ];
 const SHOW = 5;   // 분야별로 처음에 보여줄 개수
-let DATA = [], open = {};
+let DATA = [], open = {}, openGrp = {}, QUAL = [];
+
+// 같은 시험·같은 회사 일정은 한 줄로 묶기 (이름 첫 단어 기준)
+function groupKey(it) { return it.cat + "|" + String(it.name).trim().split(/\s+/)[0]; }
+function norm(s) { return String(s || "").replace(/[\s()\[\]·]/g, ""); }
+// 자격증 페이지 찾기 (qual/links.json: 정식 이름 → 줄임말 → 느슨한 줄임말 순)
+function qualLink(name) {
+  const t = norm(name);
+  for (const field of ["name", "aliases", "loose_aliases"]) {
+    for (const q of QUAL) {
+      const keys = field === "name" ? [q.name] : (q[field] || []);
+      if (keys.some(k => k && t.includes(norm(k)))) return q.url;
+    }
+  }
+  return "";
+}
 
 function todayKST() {
   const now = new Date(Date.now() + 9 * 3600 * 1000);
@@ -97,20 +115,27 @@ function fmt(dateStr) {
 }
 function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 
-function row(it) {
+function row(it, rest, gkey) {
+  rest = rest || [];
   const n = dday(it.date);
   const cls = n === 0 ? "today" : n <= 7 ? "hot" : "";
   const label = n === 0 ? "D-DAY" : `D-${n}`;
   const links = [
     it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">공식 공고 →</a>` : "",
-    it.post ? `<a href="${esc(it.post)}" target="_blank" rel="noopener">정리 글 →</a>` : ""
+    it.post ? `<a href="${esc(it.post)}" target="_blank" rel="noopener">정리 글 →</a>` : "",
+    (it.cat === "시험 일정" && qualLink(it.name)) ? `<a href="${esc(qualLink(it.name))}">시험일정·합격률 →</a>` : ""
   ].join("");
+  const more = rest.length
+    ? (openGrp[gkey]
+        ? `<div class="sub">${rest.map(r => `<div>D-${dday(r.date)} · ${esc(r.name)} <span>(${fmt(r.date)})</span></div>`).join("")}</div>`
+        : `<button class="grp" data-grp="${esc(gkey)}">같은 일정 ${rest.length}개 더 보기</button>`)
+    : "";
   return `<div class="item ${n <= 7 ? "hotrow" : ""}">
     <div class="dday ${cls}">${label}</div>
     <div class="body">
       <div class="name">${esc(it.name)}</div>
       <div class="meta"><span>${fmt(it.date)}${it.time ? " " + esc(it.time) : ""}</span>
-      <span class="links">${links}</span></div>
+      <span class="links">${links}</span></div>${more}
     </div></div>`;
 }
 
@@ -118,14 +143,22 @@ function render() {
   const live = DATA.filter(it => dday(it.date) >= 0).sort((a, b) => a.date.localeCompare(b.date));
   let secs = "", jump = "";
   for (const g of GROUPS) {
-    const items = live.filter(it => g.cats.includes(it.cat));
-    const hot = items.filter(it => dday(it.date) <= 7).length;
-    const shown = open[g.key] ? items : items.slice(0, Math.max(SHOW, hot));
+    const all = live.filter(it => g.cats.includes(it.cat));
+    const hot = all.filter(it => dday(it.date) <= 7).length;
+    const groups = new Map();
+    for (const it of all) {          // 날짜순이라 각 묶음의 첫 항목이 가장 가까운 일정
+      const k = groupKey(it);
+      if (!groups.has(k)) groups.set(k, []);
+      groups.get(k).push(it);
+    }
+    const items = [...groups.entries()];
+    const hotRows = items.filter(([, arr]) => dday(arr[0].date) <= 7).length;
+    const shown = open[g.key] ? items : items.slice(0, Math.max(SHOW, hotRows));
     jump += `<a href="#${g.key}">${g.title}${hot ? `<b>${hot}</b>` : ""}</a>`;
     secs += `<section class="sec" id="${g.key}">
-      <h2>${g.title} <span class="cnt">${items.length}개</span>${hot ? `<span class="hotcnt">7일 내 ${hot}</span>` : ""}</h2>
+      <h2>${g.title} <span class="cnt">${all.length}개</span>${hot ? `<span class="hotcnt">7일 내 ${hot}</span>` : ""}</h2>
       <div class="bar" style="background:${g.color}"></div>
-      ${shown.length ? shown.map(row).join("") : '<div class="empty">예정된 마감이 없어요.</div>'}
+      ${shown.length ? shown.map(([k, arr]) => row(arr[0], arr.slice(1), k)).join("") : '<div class="empty">예정된 마감이 없어요.</div>'}
       ${items.length > shown.length ? `<button class="more" data-key="${g.key}">${items.length - shown.length}개 더 보기</button>` : ""}
     </section>`;
   }
@@ -134,7 +167,9 @@ function render() {
 }
 document.getElementById("sections").addEventListener("click", e => {
   if (e.target.dataset.key) { open[e.target.dataset.key] = true; render(); }
+  if (e.target.dataset.grp) { openGrp[e.target.dataset.grp] = true; render(); }
 });
+fetch("qual/links.json").then(r => r.json()).then(j => { QUAL = j.items || []; render(); }).catch(() => {});
 fetch("deadlines.json", {cache: "no-store"}).then(r => r.json()).then(j => {
   DATA = j.items || [];
   document.getElementById("updated").textContent = j.updated ? `· 마지막 업데이트 ${j.updated}` : "";
