@@ -19,7 +19,7 @@ import urllib.parse
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
-SITE = "https://hae-moo.github.io/deadline-calendar"
+SITE = "https://ddaynote.com"
 KST = timezone(timedelta(hours=9))
 DATA = "data"
 
