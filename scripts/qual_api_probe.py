@@ -43,67 +43,53 @@ def save(name, data):
 
 def probe_schedule():
     url = "https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList"
-    # (연도, 종목코드) — 종목코드 1320 정보처리기사, 1471 가스기사: 종목별로 일정이 다른지 확인
-    for year, jm in ((THIS_YEAR, None), (THIS_YEAR + 1, None),
-                     (THIS_YEAR + 1, "1320"), (THIS_YEAR + 1, "1471")):
-        tag = f"{year}" + (f"_jm{jm}" if jm else "")
-        params = {"numOfRows": 50, "pageNo": 1, "dataFormat": "json", "implYy": year, "qualgbCd": "T"}
-        if jm:
-            params["jmCd"] = jm
+    for year in (THIS_YEAR, THIS_YEAR + 1):
+        rows, page = [], 1
         try:
-            text = call(url, params)
-            try:
-                data = json.loads(text)
-            except json.JSONDecodeError:
-                print(f"[일정 {tag}] JSON 아님, 앞부분: {text[:300]}")
-                continue
-            save(f"schedule_{tag}.json", data)
-            body = data.get("body") or data.get("response", {}).get("body", {})
-            items = body.get("items") or []
-            if isinstance(items, dict):
-                items = items.get("item", [])
-            if isinstance(items, dict):
-                items = [items]
-            print(f"[일정 {tag}] header={data.get('header') or data.get('response', {}).get('header')} "
-                  f"건수={len(items)}")
-            for it in items[:40]:
-                print("   ", it.get("description"), "| 필기접수", it.get("docRegStartDt"), "~",
-                      it.get("docRegEndDt"), "| 실기시험", it.get("pracExamStartDt"))
+            while True:
+                data = json.loads(call(url, {"numOfRows": 50, "pageNo": page, "dataFormat": "json",
+                                             "implYy": year, "qualgbCd": "T"}))
+                body = data.get("body") or data.get("response", {}).get("body", {})
+                items = body.get("items") or []
+                if isinstance(items, dict):
+                    items = items.get("item", [])
+                if isinstance(items, dict):
+                    items = [items]
+                rows += items
+                total = int(body.get("totalCount") or 0)
+                if not items or len(rows) >= total:
+                    break
+                page += 1
         except Exception as e:  # noqa: BLE001
-            print(f"[일정 {tag}] 실패: {e!r}")
+            print(f"[일정 {year}] 실패: {e!r}")
+        save(f"schedule_{year}.json", rows)
+        kinds = sorted({(r.get("description") or "").split(" (")[0] for r in rows})
+        print(f"[일정 {year}] 총 {len(rows)}건, 구분={kinds}")
+
+
+GRADE_CODES = [10, 20, 30, 31, 32, 33, 39]  # 기술사 기능장 기사 산업기사 1급 2급 단일등급
 
 
 def probe_pass_rate():
     url = "http://openapi.q-net.or.kr/api/service/rest/InquiryQualPassRateSVC/getList"
-    year = THIS_YEAR - 1
-    found = {}
-    # 1차 확인: 10 기술사, 20 기능장, 30 기사, 40 기능사. 산업기사 코드를 찾기 위해 11~49 도 시험.
-    for grd in [10, 20, 30, 40] + [g for g in range(11, 50) if g % 10]:
-        items, page, code, msg, total = [], 1, None, None, None
-        try:
-            while True:
-                code, msg, total, got = xml_items(call(url, {"grdCd": grd, "baseYY": year,
-                                                            "numOfRows": 1000, "pageNo": page}))
-                items += got
-                if len(got) < 1000:
-                    break
-                page += 1
-        except Exception as e:  # noqa: BLE001
-            print(f"[합격률 grdCd={grd}] 실패: {e!r}")
-            continue
-        if not items and grd % 10:
-            continue  # 빈 코드는 로그 생략
-        grades = sorted({i.get("grdNm", "") for i in items})
-        print(f"[합격률 grdCd={grd} {year}] code={code} msg={msg} total={total} "
-              f"받은건수={len(items)} 등급명={grades}")
-        if items:
-            found[grd] = items
-            for it in items[:2]:
-                print("   ", it)
-    save(f"pass_rate_{year}.json", found)
-    names = sorted({i.get("jmFldNm", "") for v in found.values() for i in v})
-    save("pass_rate_names.json", names)
-    print(f"[합격률] 종목명 {len(names)}개")
+    for year in range(THIS_YEAR - 3, THIS_YEAR + 1):
+        rows = []
+        for grd in GRADE_CODES:
+            page = 1
+            try:
+                while True:
+                    code, msg, total, got = xml_items(call(url, {"grdCd": grd, "baseYY": year,
+                                                                "numOfRows": 1000, "pageNo": page}))
+                    rows += got
+                    if len(got) < 1000:
+                        break
+                    page += 1
+            except Exception as e:  # noqa: BLE001
+                print(f"[합격률 {year} grdCd={grd}] 실패: {e!r}")
+        save(f"pass_rate_{year}.json", rows)
+        jip = [r for r in rows if r.get("jmFldNm") == "정보처리기사"]
+        print(f"[합격률 {year}] 총 {len(rows)}건, 종목 {len({r.get('jmCd') for r in rows})}개, "
+              f"정보처리기사 {len(jip)}건")
 
 
 def main():
