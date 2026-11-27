@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>청년 지원금·시험 마감 캘린더 | D-day로 한 번에 확인</title>
+<link rel="canonical" href="https://hae-moo.github.io/deadline-calendar/">
+<meta property="og:title" content="청년 지원금·시험·채용 마감 캘린더">
+<meta name="description" content="청년 지원금, 자격증 시험 접수, 인턴·채용 마감일을 D-day 순서로 정리했습니다. 매주 공식 공고를 확인해 업데이트합니다.">
+<style>
+  :root { --navy:#1b2a52; --yellow:#ffc400; --red:#e5484d; --bg:#ffffff; --card:#f4f6fa; --text:#2d3240; --sub:#7a8194; --line:#e6e9f0; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Pretendard","Noto Sans KR","Malgun Gothic",sans-serif; color:var(--text); background:var(--bg); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 18px 48px; }
+  header h1 { font-size: 26px; color: var(--navy); margin: 0 0 6px; letter-spacing:-0.5px; }
+  header h1 span { background: linear-gradient(transparent 62%, var(--yellow) 62%); }
+  header p { margin: 0; color: var(--sub); font-size: 14px; }
+  .filters { display:flex; flex-wrap:wrap; gap:8px; margin: 22px 0 18px; }
+  .filters button { border:1px solid var(--line); background:#fff; color:var(--text); border-radius:999px; padding:7px 14px; font-size:14px; cursor:pointer; font-family:inherit; }
+  .filters button.on { background:var(--navy); color:#fff; border-color:var(--navy); }
+  h2 { font-size: 17px; color: var(--navy); margin: 26px 0 10px; }
+  .soon { background:#fff5f5; border:1px solid #ffd9da; border-radius:14px; padding:6px 14px; }
+  .item { display:flex; align-items:center; gap:14px; padding:14px 4px; border-bottom:1px solid var(--line); }
+  .soon .item { border-bottom-color:#ffe5e6; }
+  .item:last-child { border-bottom:none; }
+  .dday { min-width:64px; text-align:center; font-weight:800; font-size:17px; color:var(--navy); background:var(--card); border-radius:10px; padding:8px 0; }
+  .dday.hot { background:var(--red); color:#fff; }
+  .dday.today { background:var(--yellow); color:var(--navy); }
+  .body { flex:1; min-width:0; }
+  .name { font-weight:700; font-size:15.5px; line-height:1.4; }
+  .meta { font-size:13px; color:var(--sub); margin-top:3px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .tag { font-size:12px; padding:2px 8px; border-radius:6px; background:var(--card); color:var(--navy); }
+  .links a { font-size:13px; color:var(--navy); font-weight:700; text-decoration:none; margin-right:10px; white-space:nowrap; }
+  .links a:hover { text-decoration:underline; }
+  .month { font-size:13px; font-weight:700; color:var(--sub); margin:18px 0 2px; }
+  .empty { color:var(--sub); font-size:14px; padding:14px 4px; }
+  .jump { display:flex; flex-wrap:wrap; gap:8px; margin:20px 0 6px; }
+  .jump a { border:1px solid var(--line); border-radius:999px; padding:7px 14px; font-size:14px; color:var(--text); text-decoration:none; }
+  .jump a b { color:var(--red); margin-left:4px; }
+  .grid { display:grid; grid-template-columns: 1fr; gap: 18px; }
+  .sec { border:1px solid var(--line); border-radius:16px; padding:6px 16px 10px; scroll-margin-top: 12px; }
+  .sec h2 { display:flex; align-items:center; gap:8px; margin:14px 0 6px; }
+  .sec h2 .cnt { font-size:13px; color:var(--sub); font-weight:600; }
+  .sec h2 .hotcnt { font-size:12px; color:#fff; background:var(--red); border-radius:999px; padding:2px 8px; }
+  .sec .bar { height:4px; border-radius:4px; margin-bottom:4px; }
+  .item.hotrow { background:#fff5f5; border-radius:10px; padding-left:8px; padding-right:8px; border-bottom-color:#fff; }
+  .more { display:block; width:100%; margin-top:6px; padding:9px; border:none; background:var(--card); border-radius:10px; color:var(--navy); font-weight:700; font-size:13.5px; cursor:pointer; font-family:inherit; }
+  @media (min-width: 980px) { .wrap { max-width: 1180px; } .grid { grid-template-columns: repeat(3, 1fr); align-items:start; } }
+  .about h2 { font-size:15px; margin:30px 0 6px; } .about p { font-size:14px; line-height:1.7; color:var(--text); margin:0; }
+  footer { margin-top:30px; font-size:12.5px; color:var(--sub); line-height:1.7; border-top:1px solid var(--line); padding-top:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1><span>마감 캘린더</span> · 시험·채용·지원금</h1>
+    <p>공식 공고를 확인해 매주 업데이트해요. <b id="updated"></b></p>
+  </header>
+
+  <nav class="jump" id="jump"></nav>
+  <div class="grid" id="sections"></div>
+
+  <section class="about">
+    <h2>이 캘린더는 이렇게 만들어요</h2>
+    <p>자격증 시험 접수, 인턴·신입 채용, 청년 지원금과 생활 지원제도의 신청 마감일을 공식 공고에서 확인해 분야별로 모았어요.
+    마감이 가까운 순서로 D-day를 보여주고, 마감이 지나면 목록에서 자동으로 빠져요.</p>
+  </section>
+
+  <footer>
+    일정은 주관 기관 사정에 따라 바뀔 수 있어요. 지원 전에 반드시 공식 공고에서 다시 확인하세요.<br>
+    마감이 지난 일정은 자동으로 사라지고, 새 일정은 매주 월요일에 추가돼요.
+  </footer>
+</div>
+<script>
+// 분야별 줄 (블로그 카테고리 → 캘린더 줄)
+const GROUPS = [
+  {key: "exam", title: "📝 시험·자격증", cats: ["시험 일정"], color: "#1b2a52"},
+  {key: "job",  title: "💼 채용·인턴",   cats: ["채용 정보"], color: "#3b6fd8"},
+  {key: "aid",  title: "💰 지원금·청년 정책", cats: ["생활 지원", "청년 정책"], color: "#f2a900"},
+];
+const SHOW = 5;   // 분야별로 처음에 보여줄 개수
+let DATA = [], open = {};
+
+function todayKST() {
+  const now = new Date(Date.now() + 9 * 3600 * 1000);
+  return Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+}
+function dday(dateStr) {
+  const [y, m, d] = dateStr.split("-").map(Number);
+  return Math.round((Date.UTC(y, m - 1, d) - todayKST()) / 86400000);
+}
+function fmt(dateStr) {
+  const d = new Date(dateStr + "T00:00:00+09:00");
+  return `${d.getMonth() + 1}월 ${d.getDate()}일(${"일월화수목금토"[d.getDay()]})`;
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+function row(it) {
+  const n = dday(it.date);
+  const cls = n === 0 ? "today" : n <= 7 ? "hot" : "";
+  const label = n === 0 ? "D-DAY" : `D-${n}`;
+  const links = [
+    it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">공식 공고 →</a>` : "",
+    it.post ? `<a href="${esc(it.post)}" target="_blank" rel="noopener">정리 글 →</a>` : ""
+  ].join("");
+  return `<div class="item ${n <= 7 ? "hotrow" : ""}">
+    <div class="dday ${cls}">${label}</div>
+    <div class="body">
+      <div class="name">${esc(it.name)}</div>
+      <div class="meta"><span>${fmt(it.date)}${it.time ? " " + esc(it.time) : ""}</span>
+      <span class="links">${links}</span></div>
+    </div></div>`;
+}
+
+function render() {
+  const live = DATA.filter(it => dday(it.date) >= 0).sort((a, b) => a.date.localeCompare(b.date));
+  let secs = "", jump = "";
+  for (const g of GROUPS) {
+    const items = live.filter(it => g.cats.includes(it.cat));
+    const hot = items.filter(it => dday(it.date) <= 7).length;
+    const shown = open[g.key] ? items : items.slice(0, Math.max(SHOW, hot));
+    jump += `<a href="#${g.key}">${g.title}${hot ? `<b>${hot}</b>` : ""}</a>`;
+    secs += `<section class="sec" id="${g.key}">
+      <h2>${g.title} <span class="cnt">${items.length}개</span>${hot ? `<span class="hotcnt">7일 내 ${hot}</span>` : ""}</h2>
+      <div class="bar" style="background:${g.color}"></div>
+      ${shown.length ? shown.map(row).join("") : '<div class="empty">예정된 마감이 없어요.</div>'}
+      ${items.length > shown.length ? `<button class="more" data-key="${g.key}">${items.length - shown.length}개 더 보기</button>` : ""}
+    </section>`;
+  }
+  document.getElementById("jump").innerHTML = jump;
+  document.getElementById("sections").innerHTML = secs;
+}
+document.getElementById("sections").addEventListener("click", e => {
+  if (e.target.dataset.key) { open[e.target.dataset.key] = true; render(); }
+});
+fetch("deadlines.json", {cache: "no-store"}).then(r => r.json()).then(j => {
+  DATA = j.items || [];
+  document.getElementById("updated").textContent = j.updated ? `· 마지막 업데이트 ${j.updated}` : "";
+  render();
+});
+</script>
+</body>
+</html>
