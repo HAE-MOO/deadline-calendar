@@ -1,0 +1,44 @@
+# 자격증별 시험일정·합격률 페이지 주간 갱신
+# 매주 화요일 06:13 (KST)에 공공데이터를 받아 qual/ 페이지와 sitemap.xml 을 다시 만든다.
+name: qual-pages
+
+on:
+  schedule:
+    - cron: "13 21 * * 1"   # UTC 월 21:13 = KST 화 06:13
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: qual-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 공공데이터 받기
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+        run: python scripts/fetch_qual_data.py
+      - name: 페이지 만들기
+        run: python scripts/build_qual_pages.py --top 50
+      - name: 바뀐 내용 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data qual sitemap.xml
+          if git diff --cached --quiet; then
+            echo "바뀐 내용 없음"; exit 0
+          fi
+          git commit -m "qual: $(TZ=Asia/Seoul date +%F) 자격증 페이지 주간 갱신"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
