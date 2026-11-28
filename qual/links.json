@@ -28,6 +28,105 @@
    "url": "https://ddaynote.com/qual/%EC%BB%B4%ED%93%A8%ED%84%B0%ED%99%9C%EC%9A%A9%EB%8A%A5%EB%A0%A52%EA%B8%89/"
   },
   {
+   "name": "공인중개사",
+   "grade": "국가전문자격",
+   "aliases": [
+    "중개사"
+   ],
+   "url": "https://ddaynote.com/qual/%EA%B3%B5%EC%9D%B8%EC%A4%91%EA%B0%9C%EC%82%AC/"
+  },
+  {
+   "name": "사회복지사1급",
+   "grade": "국가전문자격",
+   "aliases": [
+    "사회복지사 1급",
+    "사복 1급"
+   ],
+   "url": "https://ddaynote.com/qual/%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80%EC%82%AC1%EA%B8%89/"
+  },
+  {
+   "name": "세무사",
+   "grade": "국가전문자격",
+   "aliases": [],
+   "url": "https://ddaynote.com/qual/%EC%84%B8%EB%AC%B4%EC%82%AC/"
+  },
+  {
+   "name": "공인노무사",
+   "grade": "국가전문자격",
+   "aliases": [
+    "노무사"
+   ],
+   "url": "https://ddaynote.com/qual/%EA%B3%B5%EC%9D%B8%EB%85%B8%EB%AC%B4%EC%82%AC/"
+  },
+  {
+   "name": "주택관리사보",
+   "grade": "국가전문자격",
+   "aliases": [
+    "주택관리사"
+   ],
+   "url": "https://ddaynote.com/qual/%EC%A3%BC%ED%83%9D%EA%B4%80%EB%A6%AC%EC%82%AC%EB%B3%B4/"
+  },
+  {
+   "name": "감정평가사",
+   "grade": "국가전문자격",
+   "aliases": [],
+   "url": "https://ddaynote.com/qual/%EA%B0%90%EC%A0%95%ED%8F%89%EA%B0%80%EC%82%AC/"
+  },
+  {
+   "name": "관세사",
+   "grade": "국가전문자격",
+   "aliases": [],
+   "url": "https://ddaynote.com/qual/%EA%B4%80%EC%84%B8%EC%82%AC/"
+  },
+  {
+   "name": "행정사",
+   "grade": "국가전문자격",
+   "aliases": [
+    "일반행정사"
+   ],
+   "url": "https://ddaynote.com/qual/%ED%96%89%EC%A0%95%EC%82%AC/"
+  },
+  {
+   "name": "손해평가사",
+   "grade": "국가전문자격",
+   "aliases": [],
+   "url": "https://ddaynote.com/qual/%EC%86%90%ED%95%B4%ED%8F%89%EA%B0%80%EC%82%AC/"
+  },
+  {
+   "name": "경비지도사",
+   "grade": "국가전문자격",
+   "aliases": [
+    "일반경비지도사"
+   ],
+   "url": "https://ddaynote.com/qual/%EA%B2%BD%EB%B9%84%EC%A7%80%EB%8F%84%EC%82%AC/"
+  },
+  {
+   "name": "물류관리사",
+   "grade": "국가전문자격",
+   "aliases": [],
+   "url": "https://ddaynote.com/qual/%EB%AC%BC%EB%A5%98%EA%B4%80%EB%A6%AC%EC%82%AC/"
+  },
+  {
+   "name": "청소년상담사",
+   "grade": "국가전문자격",
+   "aliases": [
+    "청소년상담사 2급"
+   ],
+   "url": "https://ddaynote.com/qual/%EC%B2%AD%EC%86%8C%EB%85%84%EC%83%81%EB%8B%B4%EC%82%AC/"
+  },
+  {
+   "name": "소방시설관리사",
+   "grade": "국가전문자격",
+   "aliases": [],
+   "url": "https://ddaynote.com/qual/%EC%86%8C%EB%B0%A9%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EC%82%AC/"
+  },
+  {
+   "name": "변리사",
+   "grade": "국가전문자격",
+   "aliases": [],
+   "url": "https://ddaynote.com/qual/%EB%B3%80%EB%A6%AC%EC%82%AC/"
+  },
+  {
    "name": "지게차운전기능사",
    "grade": "기능사",
    "url": "https://ddaynote.com/qual/%EC%A7%80%EA%B2%8C%EC%B0%A8%EC%9A%B4%EC%A0%84%EA%B8%B0%EB%8A%A5%EC%82%AC/"

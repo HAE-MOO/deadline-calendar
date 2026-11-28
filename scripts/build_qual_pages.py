@@ -410,6 +410,100 @@ def build_manual_page(name, m, updated):
 """
 
 
+def load_pro_schedules():
+    """{종목명: [{year, seq, stage, reg, exam, pass}]} — data/schedule_S_*.json"""
+    out = defaultdict(list)
+    for path in sorted(glob.glob(os.path.join(DATA, "schedule_S_*.json"))):
+        for r in load_json(path, []):
+            name = r.get("jmNm")
+            if not name:
+                continue
+            m = re.search(r"(\d+)회\s*([^)]*)\)", r.get("description") or "")
+            out[name].append({
+                "year": r.get("implYy", ""), "seq": int(m.group(1)) if m else int(r.get("implSeq") or 0),
+                "stage": (m.group(2).strip() if m else "") or "시험",
+                "reg": (r.get("docRegStartDt"), r.get("docRegEndDt")),
+                "exam": (r.get("docExamStartDt"), r.get("docExamEndDt")),
+                "pass": r.get("docPassDt"),
+            })
+    for rows in out.values():
+        rows.sort(key=lambda x: (ymd(x["exam"][0]) or "9999", x["stage"]))
+    return out
+
+
+def build_pro_page(name, meta, rows, related, today, updated):
+    """국가전문자격 (일정 API + data/pro_quals.json)."""
+    url = f"{SITE}/qual/{name}/"
+    qnet = f"https://www.q-net.or.kr/man001.do?gId={meta.get('gId', '')}&gSite=L"
+    years = sorted({r["year"] for r in rows})
+    year_label = " · ".join(years)
+    title = f"{name} 시험일정 {years[-1] if years else updated[:4]} | 원서접수·시험·합격발표 D-day"
+    desc = (f"{name} {year_label}년 원서접수, 시험일, 합격자 발표 일정을 D-day로 정리했어요. "
+            "한국산업인력공단 공개 데이터로 매주 자동 갱신해요.")
+    events, body = [], []
+    for r in rows:
+        label = f"{r['year']}년 {r['seq']}회 {r['stage']}"
+        last = ymd(r["pass"]) or ymd(r["exam"][1]) or ymd(r["exam"][0])
+        cls = ' class="past"' if last and last < today else ""
+        body.append(f"<tr{cls}><td>{esc(label)}</td><td>{span(*r['reg'])}</td><td>{span(*r['exam'])}</td>"
+                    f"<td>{short(ymd(r['pass']))}</td></tr>")
+        for d, what in ((r["reg"][0], "원서접수 시작"), (r["reg"][1], "원서접수 마감"),
+                        (r["exam"][0], "시험일"), (r["pass"], "합격자 발표")):
+            if ymd(d):
+                events.append({"date": ymd(d), "name": f"{label} {what}"})
+    next_year = str(int(years[-1]) + 1) if years else ""
+    has_next = any(e["date"] > f"{today[:4]}-12-31" for e in events)
+    pending = ("" if has_next else
+               f'<p class="note">{next_year}년 시험일정은 아직 공단에서 공고하지 않았어요. 공고되면 이 페이지에 자동으로 반영돼요.</p>')
+    chips = "".join(f'<a href="../{esc(n)}/">{esc(n)}</a>' for n in related)
+    ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": title,
+                     "description": desc, "url": url, "dateModified": updated}, ensure_ascii=False)
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{esc(url)}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<script type="application/ld+json">{ld}</script>
+{ga_tag()}
+<style>{CSS}</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../">마감 캘린더</a> › 자격증 › 국가전문자격</div>
+<h1><span>{esc(name)}</span> 시험일정</h1>
+<p class="lead">한국산업인력공단 공개 데이터로 매주 자동 갱신해요. 기준일 {updated}</p>
+
+{NEXT_BOX if events else ""}
+<div class="btns"><a href="{esc(qnet)}" target="_blank" rel="noopener">Q-net {esc(name)} 원서접수 바로가기</a><a class="sub" href="../../">전체 마감 캘린더 보기</a></div>
+
+<h2>{esc(name)} 시험일정 ({esc(year_label)})</h2>
+<div class="scroll"><table>
+<tr><th>구분</th><th>원서접수</th><th>시험일</th><th>합격 발표</th></tr>
+{"".join(body)}
+</table></div>
+<p class="note">원서접수 기간에는 빈자리 추가 접수 기간이 포함될 수 있어요. 시험 장소와 세부 일정은 Q-net 시행계획 공고에서 확인하세요.</p>
+{pending}
+
+<h2>{esc(josa(name, "은는"))} 어떤 자격증인가요?</h2>
+<div class="info"><p>{esc(meta.get("desc", ""))} 시험은 한국산업인력공단이 시행해요.</p></div>
+{f"<h2>같이 많이 보는 국가전문자격</h2><div class='chips'>{chips}</div>" if chips else ""}
+
+<footer>
+출처: 한국산업인력공단(공공데이터포털 국가자격 시험일정 조회 서비스).
+일정은 공단 사정에 따라 바뀔 수 있으니 접수 전에 반드시 <a href="{esc(qnet)}" target="_blank" rel="noopener">Q-net</a>에서 다시 확인하세요.<br><a href="../../privacy/" style="color:inherit">개인정보처리방침</a>
+</footer>
+</div>
+{dday_js(events)}
+</body>
+</html>
+"""
+
+
 def build_page(name, q, info, schedules, related, today, updated):
     grade = q["grade"]
     rows = schedules.get(SCHEDULE_GROUP.get(grade, ""), [])
@@ -479,8 +573,9 @@ INDEX_CSS = CSS + """
 """
 
 
-def build_index(names, rates, updated, manual=None):
+def build_index(names, rates, updated, manual=None, pro=None):
     manual = manual or {}
+    pro = pro or []
     by_grade = defaultdict(list)
     for n in names:
         by_grade[rates[n]["grade"]].append(n)
@@ -494,6 +589,9 @@ def build_index(names, rates, updated, manual=None):
     if manual:
         chips = "".join(f'<a href="{esc(n)}/">{esc(n)}</a>' for n in manual)
         secs.append(f'<section class="grade"><h2>대한상공회의소 (상시시험)</h2><div class="chips">{chips}</div></section>')
+    if pro:
+        chips = "".join(f'<a href="{esc(n)}/">{esc(n)}</a>' for n in pro)
+        secs.append(f'<section class="grade"><h2>국가전문자격</h2><div class="chips">{chips}</div></section>')
     secs += secs_api
     title = "국가기술자격 시험일정·합격률 모음 | 자격증별 D-day"
     desc = "응시자가 많은 국가기술자격 자격증의 시험일정, 접수 D-day, 회차별 합격률을 자격증별로 정리했어요. 매주 자동 갱신."
@@ -562,18 +660,31 @@ def main():
             os.makedirs(d, exist_ok=True)
             with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
                 f.write(build_manual_page(name, m, today))
-    print(f"페이지 {len(chosen)}개 + 직접 관리 {len(manual)}개 생성")
+    pro_meta = {k: v for k, v in load_json(os.path.join(DATA, "pro_quals.json"), {}).items()
+                if not k.startswith("_") and isinstance(v, dict)}
+    pro_rows = load_pro_schedules()
+    pro = [n for n in pro_meta if pro_rows.get(n)]
+    if not a.only:
+        for name in pro:
+            related = [n for n in pro if n != name][:8]
+            d = os.path.join(a.out, name)
+            os.makedirs(d, exist_ok=True)
+            with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
+                f.write(build_pro_page(name, pro_meta[name], pro_rows[name], related, today, today))
+    print(f"페이지 {len(chosen)}개 + 직접 관리 {len(manual)}개 + 국가전문자격 {len(pro)}개 생성")
 
     if not a.only:
         names = [n for n in chosen if n in rates]
         with open(os.path.join(a.out, "index.html"), "w", encoding="utf-8") as f:
-            f.write(build_index(names, rates, today, manual))
+            f.write(build_index(names, rates, today, manual, pro))
         with open("sitemap.xml", "w", encoding="utf-8") as f:
-            f.write(build_sitemap(list(manual) + names, today))
+            f.write(build_sitemap(list(manual) + pro + names, today))
         # 블로그 자동화가 읽어 가는 링크 목록 (종목명 → 페이지 주소)
         links = [{"name": n, "grade": m.get("grade", ""), "aliases": m.get("aliases", []),
                   "loose_aliases": m.get("loose_aliases", []),
                   "url": f"{SITE}/qual/{urllib.parse.quote(n)}/"} for n, m in manual.items()]
+        links += [{"name": n, "grade": "국가전문자격", "aliases": pro_meta[n].get("aliases", []),
+                   "url": f"{SITE}/qual/{urllib.parse.quote(n)}/"} for n in pro]
         links += [{"name": n, "grade": rates[n]["grade"],
                    "url": f"{SITE}/qual/{urllib.parse.quote(n)}/"} for n in names]
         with open(os.path.join(a.out, "links.json"), "w", encoding="utf-8") as f:

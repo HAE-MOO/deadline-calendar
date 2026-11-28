@@ -112,7 +112,8 @@ def main():
 
     def fetch_pro(y):
         out = []
-        for name, jm in pro.items():
+        for name, v in pro.items():
+            jm = v["jmCd"] if isinstance(v, dict) else v
             for r in fetch_schedule(y, "S", jm):
                 r["jmNm"] = name
                 r["jmCd"] = jm
