@@ -31,11 +31,11 @@ def call(url, params):
         return r.read().decode("utf-8", errors="replace")
 
 
-def fetch_schedule(year):
+def fetch_schedule(year, qualgb="T"):
     rows, page = [], 1
     while True:
         data = json.loads(call(SCHEDULE_URL, {"numOfRows": 50, "pageNo": page, "dataFormat": "json",
-                                              "implYy": year, "qualgbCd": "T"}))
+                                              "implYy": year, "qualgbCd": qualgb}))
         header = data.get("header") or data.get("response", {}).get("header", {})
         if str(header.get("resultCode")) not in ("00", "0"):
             raise RuntimeError(f"일정 API 오류: {header}")
@@ -101,6 +101,8 @@ def main():
     os.makedirs(DATA, exist_ok=True)
     for y in (THIS_YEAR, THIS_YEAR + 1):
         save_checked(f"schedule_{y}.json", lambda y=y: fetch_schedule(y))
+        # 국가전문자격 (공인중개사·사회복지사 등) — 파일 이름으로 국가기술자격과 구분
+        save_checked(f"schedule_S_{y}.json", lambda y=y: fetch_schedule(y, "S"))
     for y in range(THIS_YEAR - 3, THIS_YEAR + 1):
         save_checked(f"pass_rate_{y}.json", lambda y=y: fetch_pass_rate(y))
 
