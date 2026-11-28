@@ -21,6 +21,15 @@ from datetime import datetime, timedelta, timezone
 
 SITE = "https://ddaynote.com"
 KST = timezone(timedelta(hours=9))
+GA_ID = "G-045Q5ZFENV"  # 구글 애널리틱스 측정 ID (비워 두면 태그를 넣지 않음)
+
+
+def ga_tag():
+    if not GA_ID or "X" in GA_ID:
+        return ""
+    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+            "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+            f"gtag('js',new Date());gtag('config','{GA_ID}');</script>")
 DATA = "data"
 
 # 합격률 API 등급명 → 시험일정 API 등급 구분
@@ -359,6 +368,7 @@ def build_manual_page(name, m, updated):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <script type="application/ld+json">{ld}</script>
+{ga_tag()}
 <style>{CSS}</style>
 </head>
 <body>
@@ -391,7 +401,7 @@ def build_manual_page(name, m, updated):
 
 <footer>
 출처: {esc(m.get("agency", ""))} 시험안내, 국가기술자격 통계연보. 상시시험은 시험장마다 열리는 날짜가 달라요.
-접수 전에 반드시 <a href="{agency_url}" target="_blank" rel="noopener">공식 홈페이지</a>에서 다시 확인하세요.
+접수 전에 반드시 <a href="{agency_url}" target="_blank" rel="noopener">공식 홈페이지</a>에서 다시 확인하세요.<br><a href="../../privacy/" style="color:inherit">개인정보처리방침</a>
 </footer>
 </div>
 {dday_js(m.get("events", []))}
@@ -436,6 +446,7 @@ def build_page(name, q, info, schedules, related, today, updated):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <script type="application/ld+json">{ld}</script>
+{ga_tag()}
 <style>{CSS}</style>
 </head>
 <body>
@@ -454,7 +465,7 @@ def build_page(name, q, info, schedules, related, today, updated):
 
 <footer>
 출처: 한국산업인력공단(공공데이터포털 국가자격 시험일정·연도별 회별 국가기술자격 합격률·국가기술자격 종목별 시험정보). 데이터는 이용허락범위 제한 없음으로 제공돼요.<br>
-일정은 공단 사정에 따라 바뀔 수 있으니 접수 전에 반드시 <a href="https://www.q-net.or.kr" target="_blank" rel="noopener">Q-net</a>에서 다시 확인하세요.
+일정은 공단 사정에 따라 바뀔 수 있으니 접수 전에 반드시 <a href="https://www.q-net.or.kr" target="_blank" rel="noopener">Q-net</a>에서 다시 확인하세요.<br><a href="../../privacy/" style="color:inherit">개인정보처리방침</a>
 </footer>
 </div>
 {dday_js(events)}
@@ -489,19 +500,19 @@ def build_index(names, rates, updated, manual=None):
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{SITE}/qual/"><style>{INDEX_CSS}</style></head>
+<link rel="canonical" href="{SITE}/qual/">{ga_tag()}<style>{INDEX_CSS}</style></head>
 <body><div class="wrap">
 <div class="crumb"><a href="../">마감 캘린더</a> › 자격증</div>
 <h1><span>자격증별</span> 시험일정·합격률</h1>
 <p class="lead">작년 응시자가 많은 순서로 정리했어요. 공단 공개 데이터로 매주 자동 갱신해요. 기준일 {updated}</p>
 {''.join(secs)}
-<footer>출처: 한국산업인력공단(공공데이터포털), 대한상공회의소 자격평가사업단. 접수 전에 반드시 공식 홈페이지에서 일정을 다시 확인하세요.</footer>
+<footer>출처: 한국산업인력공단(공공데이터포털), 대한상공회의소 자격평가사업단. 접수 전에 반드시 공식 홈페이지에서 일정을 다시 확인하세요.<br><a href="../privacy/" style="color:inherit">개인정보처리방침</a></footer>
 </div></body></html>
 """
 
 
 def build_sitemap(names, updated):
-    urls = [f"{SITE}/", f"{SITE}/qual/"] + [f"{SITE}/qual/{urllib.parse.quote(n)}/" for n in names]
+    urls = [f"{SITE}/", f"{SITE}/qual/", f"{SITE}/privacy/"] + [f"{SITE}/qual/{urllib.parse.quote(n)}/" for n in names]
     body = "".join(f"<url><loc>{esc(u)}</loc><lastmod>{updated}</lastmod></url>" for u in urls)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n')
