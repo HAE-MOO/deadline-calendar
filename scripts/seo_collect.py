@@ -116,6 +116,7 @@ def naver_keywords(names):
     hints = []
     for n in names:
         hints += [n.replace(" ", ""), (n + "시험일정").replace(" ", "")]
+    hints += [k.replace(" ", "") for k in hub_keywords()]
     exact, related = {}, {}
     for i in range(0, len(hints), 5):            # 한 번에 5개까지
         batch = hints[i:i + 5]
@@ -144,6 +145,32 @@ def page_names():
         with open("qual/links.json", encoding="utf-8") as f:
             return [i["name"] for i in json.load(f)["items"]]
     except (OSError, json.JSONDecodeError, KeyError):
+        return []
+
+
+def covered_terms():
+    """이미 페이지가 있는 것으로 볼 이름들 (정식 이름 + 줄임말 + 등급별 모음 키워드)."""
+    terms = []
+    try:
+        with open("qual/links.json", encoding="utf-8") as f:
+            for i in json.load(f)["items"]:
+                terms += [i["name"]] + list(i.get("aliases") or []) + list(i.get("loose_aliases") or [])
+    except (OSError, json.JSONDecodeError, KeyError):
+        pass
+    try:
+        with open("qual/hubs.json", encoding="utf-8") as f:
+            for h in json.load(f):
+                terms += h.get("keywords", [])
+    except (OSError, json.JSONDecodeError):
+        pass
+    return sorted({t.replace(" ", "").upper() for t in terms if t}, key=len, reverse=True)
+
+
+def hub_keywords():
+    try:
+        with open("qual/hubs.json", encoding="utf-8") as f:
+            return [k for h in json.load(f) for k in h.get("keywords", [])]
+    except (OSError, json.JSONDecodeError):
         return []
 
 
@@ -180,7 +207,7 @@ def report(data):
         for k, v in sorted(nv["exact"].items(), key=lambda x: -x[1]["monthly"]):
             L.append(f"| {k} | {v['monthly']:,} | {v['comp']} |")
         L += ["", "**아직 페이지가 없는 연관 검색어 (시험·일정·합격 포함, 상위 30)**", ""]
-        have = {n.replace(" ", "").upper() for n in data["pages"]}
+        have = covered_terms()
         cnt = 0
         for k, v in nv["related"].items():
             if not any(h in k.upper() for h in have):

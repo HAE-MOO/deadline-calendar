@@ -1,0 +1,35 @@
+[
+ {
+  "slug": "기사-시험일정",
+  "name": "기사·산업기사 시험일정",
+  "keywords": [
+   "기사시험일정",
+   "산업기사시험일정"
+  ],
+  "url": "https://ddaynote.com/qual/%EA%B8%B0%EC%82%AC-%EC%8B%9C%ED%97%98%EC%9D%BC%EC%A0%95/"
+ },
+ {
+  "slug": "기능사-시험일정",
+  "name": "기능사 시험일정",
+  "keywords": [
+   "기능사시험일정"
+  ],
+  "url": "https://ddaynote.com/qual/%EA%B8%B0%EB%8A%A5%EC%82%AC-%EC%8B%9C%ED%97%98%EC%9D%BC%EC%A0%95/"
+ },
+ {
+  "slug": "기술사-시험일정",
+  "name": "기술사 시험일정",
+  "keywords": [
+   "기술사시험일정"
+  ],
+  "url": "https://ddaynote.com/qual/%EA%B8%B0%EC%88%A0%EC%82%AC-%EC%8B%9C%ED%97%98%EC%9D%BC%EC%A0%95/"
+ },
+ {
+  "slug": "기능장-시험일정",
+  "name": "기능장 시험일정",
+  "keywords": [
+   "기능장시험일정"
+  ],
+  "url": "https://ddaynote.com/qual/%EA%B8%B0%EB%8A%A5%EC%9E%A5-%EC%8B%9C%ED%97%98%EC%9D%BC%EC%A0%95/"
+ }
+]
