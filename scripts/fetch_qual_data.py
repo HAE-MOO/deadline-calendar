@@ -31,11 +31,13 @@ def call(url, params):
         return r.read().decode("utf-8", errors="replace")
 
 
-def fetch_schedule(year, qualgb="T"):
+def fetch_schedule(year, qualgb="T", jm=None):
     rows, page = [], 1
     while True:
-        data = json.loads(call(SCHEDULE_URL, {"numOfRows": 50, "pageNo": page, "dataFormat": "json",
-                                              "implYy": year, "qualgbCd": qualgb}))
+        params = {"numOfRows": 50, "pageNo": page, "dataFormat": "json", "implYy": year, "qualgbCd": qualgb}
+        if jm:
+            params["jmCd"] = jm
+        data = json.loads(call(SCHEDULE_URL, params))
         header = data.get("header") or data.get("response", {}).get("header", {})
         if str(header.get("resultCode")) not in ("00", "0"):
             raise RuntimeError(f"일정 API 오류: {header}")
@@ -101,8 +103,24 @@ def main():
     os.makedirs(DATA, exist_ok=True)
     for y in (THIS_YEAR, THIS_YEAR + 1):
         save_checked(f"schedule_{y}.json", lambda y=y: fetch_schedule(y))
-        # 국가전문자격 (공인중개사·사회복지사 등) — 파일 이름으로 국가기술자격과 구분
-        save_checked(f"schedule_S_{y}.json", lambda y=y: fetch_schedule(y, "S"))
+    # 국가전문자격: 종목 이름이 응답에 없어서 종목코드별로 따로 받는다 (data/pro_quals.json)
+    try:
+        with open(os.path.join(DATA, "pro_quals.json"), encoding="utf-8") as f:
+            pro = {k: v for k, v in json.load(f).items() if not k.startswith("_")}
+    except (OSError, json.JSONDecodeError):
+        pro = {}
+
+    def fetch_pro(y):
+        out = []
+        for name, jm in pro.items():
+            for r in fetch_schedule(y, "S", jm):
+                r["jmNm"] = name
+                r["jmCd"] = jm
+                out.append(r)
+        return out
+
+    for y in (THIS_YEAR, THIS_YEAR + 1):
+        save_checked(f"schedule_S_{y}.json", lambda y=y: fetch_pro(y))
     for y in range(THIS_YEAR - 3, THIS_YEAR + 1):
         save_checked(f"pass_rate_{y}.json", lambda y=y: fetch_pass_rate(y))
 
