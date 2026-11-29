@@ -1,12 +1,19 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "items": [
   {
-   "date": "2026-11-28",
-   "time": "",
-   "name": "빅데이터분석기사 13회 실기 시험일",
-   "cat": "시험 일정",
-   "url": "http://dataq.or.kr"
+   "date": "2026-11-30",
+   "time": "18:00",
+   "name": "문화누리카드 신규발급·재충전 마감",
+   "cat": "생활 지원",
+   "url": "https://www.mnuri.kr/main/main.do"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "23:59",
+   "name": "슈프리마 채용연계형 인턴 서류 마감",
+   "cat": "채용 정보",
+   "url": ""
   },
   {
    "date": "2026-12-02",
@@ -18,16 +25,16 @@
   {
    "date": "2026-12-06",
    "time": "",
-   "name": "당근 프로덕트 빌더 인턴십 지원 마감",
+   "name": "OK금융그룹 채용형 인턴 접수 마감",
    "cat": "채용 정보",
-   "url": "https://careers.daangn.com/2027-product-builder-internship"
+   "url": ""
   },
   {
    "date": "2026-12-06",
    "time": "",
-   "name": "OK금융그룹 채용형 인턴 접수 마감",
+   "name": "당근 프로덕트 빌더 인턴십 지원 마감",
    "cat": "채용 정보",
-   "url": ""
+   "url": "https://careers.daangn.com/2027-product-builder-internship"
   },
   {
    "date": "2026-12-08",
@@ -42,6 +49,13 @@
    "name": "컴활 실기 연내 접수 마감",
    "cat": "시험 일정",
    "url": ""
+  },
+  {
+   "date": "2026-12-15",
+   "time": "",
+   "name": "문화누리카드(9463-17XX) 온라인 재발급 마감",
+   "cat": "생활 지원",
+   "url": "https://www.mcst.go.kr/kor/s_policy/subPolicy/cultureart/cultureart06.jsp"
   },
   {
    "date": "2026-12-15",
@@ -77,6 +91,97 @@
    "name": "제미나이 대학생 1년 무료 신청 마감",
    "cat": "생활 지원",
    "url": ""
+  },
+  {
+   "date": "2026-12-31",
+   "time": "23:59",
+   "name": "문화누리카드 2026 지원금 사용 마감",
+   "cat": "생활 지원",
+   "url": "https://www.mnuri.kr/useOfCard/useInfo.do"
+  },
+  {
+   "date": "2027-01-19",
+   "time": "17:00",
+   "name": "한능검 제82회 원서접수 마감",
+   "cat": "시험 일정",
+   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "18:00",
+   "name": "국가직 9급 공채 원서접수 마감",
+   "cat": "채용 정보",
+   "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475"
+  },
+  {
+   "date": "2027-02-13",
+   "time": "",
+   "name": "한능검 제82회 시험일",
+   "cat": "시험 일정",
+   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
+  },
+  {
+   "date": "2027-03-27",
+   "time": "",
+   "name": "국가직 9급 공채 필기시험일",
+   "cat": "채용 정보",
+   "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475"
+  },
+  {
+   "date": "2027-04-27",
+   "time": "17:00",
+   "name": "한능검 제83회 원서접수 마감",
+   "cat": "시험 일정",
+   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
+  },
+  {
+   "date": "2027-05-23",
+   "time": "",
+   "name": "한능검 제83회 시험일",
+   "cat": "시험 일정",
+   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
+  },
+  {
+   "date": "2027-07-13",
+   "time": "17:00",
+   "name": "한능검 제84회 원서접수 마감",
+   "cat": "시험 일정",
+   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
+  },
+  {
+   "date": "2027-07-16",
+   "time": "18:00",
+   "name": "국가직 7급 공채 원서접수 마감",
+   "cat": "채용 정보",
+   "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475"
+  },
+  {
+   "date": "2027-08-07",
+   "time": "",
+   "name": "한능검 제84회 시험일",
+   "cat": "시험 일정",
+   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
+  },
+  {
+   "date": "2027-10-16",
+   "time": "",
+   "name": "한능검 제85회 시험일",
+   "cat": "시험 일정",
+   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
+  },
+  {
+   "date": "2027-11-09",
+   "time": "17:00",
+   "name": "한능검 제86회 원서접수 마감",
+   "cat": "시험 일정",
+   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
+  },
+  {
+   "date": "2027-11-27",
+   "time": "",
+   "name": "한능검 제86회 시험일",
+   "cat": "시험 일정",
+   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
   }
  ]
 }
