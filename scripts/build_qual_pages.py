@@ -299,7 +299,7 @@ def info_section(name, info):
     return "".join(parts)
 
 
-def dday_js(events):
+def dday_js(events, empty=("올해 남은 일정이 없어요", "내년 일정이 공고되면 자동으로 추가돼요.")):
     return """<script>
 (function(){
   var ev = %EVENTS%;
@@ -309,8 +309,9 @@ def dday_js(events):
   function dd(d){ var n = Math.round((Date.parse(d)-t0)/864e5); return n===0 ? "D-DAY" : "D-"+n; }
   if (!document.getElementById("nd")) return;
   if (!up.length) {
-    document.getElementById("nt").textContent = "올해 남은 일정이 없어요";
-    document.getElementById("ns").textContent = "내년 일정이 공고되면 자동으로 추가돼요.";
+    document.getElementById("nd").style.display = "none";
+    document.getElementById("nt").textContent = %EMPTY_T%;
+    document.getElementById("ns").textContent = %EMPTY_S%;
     return;
   }
   var box = document.getElementById("next"); box.className = "next";
@@ -322,7 +323,9 @@ def dday_js(events):
     return "<li><b>"+dd(e.date)+"</b><span>"+e.name+" ("+e.date.slice(5).replace("-", ".")+")</span></li>";
   }).join("");
 })();
-</script>""".replace("%EVENTS%", json.dumps(sorted(events, key=lambda e: e["date"]), ensure_ascii=False))
+</script>""".replace("%EVENTS%", json.dumps(sorted(events, key=lambda e: e["date"]), ensure_ascii=False)
+              ).replace("%EMPTY_T%", json.dumps(empty[0], ensure_ascii=False)
+              ).replace("%EMPTY_S%", json.dumps(empty[1], ensure_ascii=False))
 
 
 NEXT_BOX = ('<div class="next none" id="next"><div class="dday" id="nd">-</div><div>'
@@ -409,6 +412,86 @@ def build_manual_page(name, m, updated):
 </footer>
 </div>
 {dday_js(m.get("events", []))}
+</body>
+</html>
+"""
+
+
+def build_round_page(name, m, existing, updated):
+    """회차가 정해졌지만 API가 없는 시험 (data/round_quals.json)."""
+    url = f"{SITE}/qual/{name}/"
+    short_nm = m.get("short") or name
+    year = m.get("year") or updated[:4]
+    full = m.get("full", "")
+    head = f"{short_nm}({full})" if full else (f"{short_nm}({name})" if short_nm != name else name)
+    has_rates = bool(m.get("rates"))
+    title = f"{short_nm} 시험일정 {year} | 접수기간, 시험일, 발표일 D-day" + (" 합격률" if has_rates else "")
+    desc = (f"{year} {head} 시험일정을 회차별 접수기간, 시험일, 발표일로 정리하고 다음 일정까지 D-day로 보여줘요. "
+            f"시험 과목, 합격 기준, 응시료{', 합격률' if has_rates else ''}도 한 페이지에 모았어요.")
+    def table(cols, rows):
+        th = "".join(f"<th>{esc(c)}</th>" for c in cols)
+        tr = "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in r) + "</tr>" for r in rows)
+        return f'<div class="scroll"><table><tr>{th}</tr>{tr}</table></div>'
+    subj = "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td><td>{esc(c)}</td><td>{esc(d)}</td></tr>"
+                   for a, b, c, d in m.get("subjects", []))
+    chips = "".join(f'<a href="../{esc(r)}/">{esc(r)}</a>' for r in m.get("related", []) if r in existing)
+    ld = json.dumps({"@context": "https://schema.org", "@type": "WebPage", "name": title,
+                     "description": desc, "url": url, "dateModified": updated}, ensure_ascii=False)
+    agency, agency_url = esc(m.get("agency", "")), esc(m.get("agency_url", ""))
+    pending = (f'<div class="next none"><div><div class="t">{esc(year)}년 일정 공고 전</div>'
+               f'<div class="s">{esc(m["pending"])}</div></div></div>') if m.get("pending") else ""
+    notice = (f'<div class="next none"><div><div class="t">알아둘 변경 사항</div>'
+              f'<div class="s">{esc(m["notice"])}</div></div></div>') if m.get("notice") else ""
+    rates = ""
+    if has_rates:
+        rates = (f'<h2>{esc(short_nm)} {esc(m.get("rates_title", "합격률"))}</h2>'
+                 + table(m.get("rate_cols", []), m["rates"])
+                 + f'<p class="note">{esc(m.get("rate_source", ""))}</p>')
+    empty = tuple(m.get("empty") or ("올해 남은 일정이 없어요", "다음 일정이 공고되면 이 페이지에 반영할게요."))
+    return f"""<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{esc(url)}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<script type="application/ld+json">{ld}</script>
+{ga_tag()}
+<style>{CSS}</style>
+</head>
+<body>
+<div class="wrap">
+<div class="crumb"><a href="../../">마감 캘린더</a> › <a href="../">자격증</a> › {esc(m.get("grade", ""))}</div>
+<h1><span>{esc(short_nm)}</span> 시험일정 {esc(year)}</h1>
+<p class="lead">{esc(full or name)}, {agency} 시행. 기준일 {updated}</p>
+
+{"" if (m.get("pending") and not m.get("events")) else NEXT_BOX}
+<div class="btns"><a href="{agency_url}" target="_blank" rel="noopener">{agency} 접수 바로가기</a><a class="sub" href="../../">전체 마감 캘린더 보기</a></div>
+{pending}
+<h2>{esc(m.get("rounds_title", short_nm + " 시험일정"))}</h2>
+{table(m.get("round_cols", []), m.get("rounds", []))}
+<div class="info" style="margin-top:10px"><p>{esc(m.get("schedule_note", ""))}</p></div>
+{notice}
+
+<h2>{esc(short_nm)} 시험 과목과 합격 기준</h2>
+<div class="scroll"><table><tr><th>구분</th><th>과목</th><th>출제 형태</th><th>시간</th></tr>{subj}</table></div>
+<div class="info" style="margin-top:10px">{"".join(f"<p>· {esc(c)}</p>" for c in m.get("criteria", []))}
+<p>· 응시료: {esc(m.get("fee", ""))}</p><p>· {esc(m.get("eligibility", ""))}</p></div>
+{rates}
+
+<h2>{esc(short_nm)} 어떤 시험인가요?</h2>
+<div class="info"><p>{esc(m.get("overview", ""))}</p></div>
+{f"<h2>같이 보는 자격증</h2><div class='chips'>{chips}</div>" if chips else ""}
+
+<footer>
+출처: {agency} 시험 공고. 일정은 시행기관 사정으로 바뀔 수 있어요.
+접수 전에 반드시 <a href="{agency_url}" target="_blank" rel="noopener">공식 홈페이지</a>에서 다시 확인하세요.<br><a href="../../privacy/" style="color:inherit">개인정보처리방침</a>
+</footer>
+</div>
+{dday_js(m.get("events", []), empty)}
 </body>
 </html>
 """
@@ -641,8 +724,9 @@ INDEX_CSS = CSS + """
 """
 
 
-def build_index(names, rates, updated, manual=None, pro=None, hubs=None):
+def build_index(names, rates, updated, manual=None, pro=None, hubs=None, rounds=None):
     manual = manual or {}
+    rounds = rounds or {}
     pro = pro or []
     hubs = hubs or []
     by_grade = defaultdict(list)
@@ -658,6 +742,9 @@ def build_index(names, rates, updated, manual=None, pro=None, hubs=None):
     if hubs:
         chips = "".join(f'<a href="{esc(h["slug"])}/">{esc(h["name"])} 총정리</a>' for h in hubs)
         secs.append(f'<section class="grade"><h2>등급별 시험일정 한눈에 보기</h2><div class="chips">{chips}</div></section>')
+    if rounds:
+        chips = "".join(f'<a href="{esc(n)}/">{esc(m.get("short") or n)}</a>' for n, m in rounds.items())
+        secs.append(f'<section class="grade"><h2>한국사, 한국어, 데이터 자격</h2><div class="chips">{chips}</div></section>')
     if manual:
         chips = "".join(f'<a href="{esc(n)}/">{esc(n)}</a>' for n in manual)
         secs.append(f'<section class="grade"><h2>대한상공회의소 (상시시험)</h2><div class="chips">{chips}</div></section>')
@@ -676,7 +763,7 @@ def build_index(names, rates, updated, manual=None, pro=None, hubs=None):
 <h1><span>자격증별</span> 시험일정·합격률</h1>
 <p class="lead">작년 응시자가 많은 순서로 정리했어요. 공단 공개 데이터로 매주 자동 갱신해요. 기준일 {updated}</p>
 {''.join(secs)}
-<footer>출처: 한국산업인력공단(공공데이터포털), 대한상공회의소 자격평가사업단. 접수 전에 반드시 공식 홈페이지에서 일정을 다시 확인하세요.<br><a href="../privacy/" style="color:inherit">개인정보처리방침</a></footer>
+<footer>출처: 한국산업인력공단(공공데이터포털), 대한상공회의소 자격평가사업단, 국사편찬위원회, KBS한국어진흥원, 한국데이터산업진흥원. 접수 전에 반드시 공식 홈페이지에서 일정을 다시 확인하세요.<br><a href="../privacy/" style="color:inherit">개인정보처리방침</a></footer>
 </div></body></html>
 """
 
@@ -732,6 +819,8 @@ def main():
             os.makedirs(d, exist_ok=True)
             with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
                 f.write(build_manual_page(name, m, today))
+    rounds = {k: v for k, v in load_json(os.path.join(DATA, "round_quals.json"), {}).items()
+              if not k.startswith("_")}
     pro_meta = {k: v for k, v in load_json(os.path.join(DATA, "pro_quals.json"), {}).items()
                 if not k.startswith("_") and isinstance(v, dict)}
     pro_rows = load_pro_schedules()
@@ -743,6 +832,13 @@ def main():
             os.makedirs(d, exist_ok=True)
             with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
                 f.write(build_pro_page(name, pro_meta[name], pro_rows[name], related, today, today))
+    if not a.only:
+        existing = set(chosen) | set(manual) | set(pro) | set(rounds)
+        for name, m in rounds.items():
+            d = os.path.join(a.out, name)
+            os.makedirs(d, exist_ok=True)
+            with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
+                f.write(build_round_page(name, m, existing, today))
     hubs = []
     if not a.only:
         for slug, label, grade, grades, kws in HUBS:
@@ -758,18 +854,18 @@ def main():
                          "url": f"{SITE}/qual/{urllib.parse.quote(slug)}/"})
         with open(os.path.join(a.out, "hubs.json"), "w", encoding="utf-8") as f:
             json.dump(hubs, f, ensure_ascii=False, indent=1)
-    print(f"페이지 {len(chosen)}개 + 직접 관리 {len(manual)}개 + 국가전문자격 {len(pro)}개 + 등급별 모음 {len(hubs)}개 생성")
+    print(f"페이지 {len(chosen)}개 + 직접 관리 {len(manual)}개 + 회차형 {len(rounds)}개 + 국가전문자격 {len(pro)}개 + 등급별 모음 {len(hubs)}개 생성")
 
     if not a.only:
         names = [n for n in chosen if n in rates]
         with open(os.path.join(a.out, "index.html"), "w", encoding="utf-8") as f:
-            f.write(build_index(names, rates, today, manual, pro, hubs))
+            f.write(build_index(names, rates, today, manual, pro, hubs, rounds))
         with open("sitemap.xml", "w", encoding="utf-8") as f:
-            f.write(build_sitemap([h["slug"] for h in hubs] + list(manual) + pro + names, today))
+            f.write(build_sitemap([h["slug"] for h in hubs] + list(rounds) + list(manual) + pro + names, today))
         # 블로그 자동화가 읽어 가는 링크 목록 (종목명 → 페이지 주소)
         links = [{"name": n, "grade": m.get("grade", ""), "aliases": m.get("aliases", []),
                   "loose_aliases": m.get("loose_aliases", []),
-                  "url": f"{SITE}/qual/{urllib.parse.quote(n)}/"} for n, m in manual.items()]
+                  "url": f"{SITE}/qual/{urllib.parse.quote(n)}/"} for n, m in list(manual.items()) + list(rounds.items())]
         links += [{"name": n, "grade": "국가전문자격", "aliases": pro_meta[n].get("aliases", []),
                    "url": f"{SITE}/qual/{urllib.parse.quote(n)}/"} for n in pro]
         links += [{"name": n, "grade": rates[n]["grade"],

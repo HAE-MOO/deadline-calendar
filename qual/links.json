@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "items": [
   {
    "name": "컴퓨터활용능력1급",
@@ -26,6 +26,56 @@
     "컴퓨터활용능력"
    ],
    "url": "https://ddaynote.com/qual/%EC%BB%B4%ED%93%A8%ED%84%B0%ED%99%9C%EC%9A%A9%EB%8A%A5%EB%A0%A52%EA%B8%89/"
+  },
+  {
+   "name": "한국사능력검정시험",
+   "grade": "국사편찬위원회 검정시험",
+   "aliases": [
+    "한능검",
+    "한국사능력검정",
+    "한국사 시험",
+    "한국사검정"
+   ],
+   "loose_aliases": [
+    "한국사"
+   ],
+   "url": "https://ddaynote.com/qual/%ED%95%9C%EA%B5%AD%EC%82%AC%EB%8A%A5%EB%A0%A5%EA%B2%80%EC%A0%95%EC%8B%9C%ED%97%98/"
+  },
+  {
+   "name": "KBS한국어능력시험",
+   "grade": "국가공인 민간자격",
+   "aliases": [
+    "KBS한국어",
+    "KBS 한국어능력시험",
+    "KBS 한국어",
+    "kbs한국어능력시험"
+   ],
+   "loose_aliases": [],
+   "url": "https://ddaynote.com/qual/KBS%ED%95%9C%EA%B5%AD%EC%96%B4%EB%8A%A5%EB%A0%A5%EC%8B%9C%ED%97%98/"
+  },
+  {
+   "name": "ADsP",
+   "grade": "국가공인 민간자격",
+   "aliases": [
+    "ADsP",
+    "adsp",
+    "데이터분석 준전문가",
+    "데이터분석준전문가"
+   ],
+   "loose_aliases": [],
+   "url": "https://ddaynote.com/qual/ADsP/"
+  },
+  {
+   "name": "SQLD",
+   "grade": "국가공인 민간자격",
+   "aliases": [
+    "SQLD",
+    "sqld",
+    "SQL개발자",
+    "SQL 개발자"
+   ],
+   "loose_aliases": [],
+   "url": "https://ddaynote.com/qual/SQLD/"
   },
   {
    "name": "공인중개사",
