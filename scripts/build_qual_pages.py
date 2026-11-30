@@ -24,6 +24,15 @@ KST = timezone(timedelta(hours=9))
 GA_ID = "G-045Q5ZFENV"  # 구글 애널리틱스 측정 ID (비워 두면 태그를 넣지 않음)
 
 
+HEAD_META = (f'<link rel="icon" href="{SITE}/favicon.ico" sizes="any">'
+             f'<link rel="icon" href="{SITE}/assets/favicon.svg" type="image/svg+xml">'
+             f'<link rel="apple-touch-icon" href="{SITE}/assets/apple-touch-icon.png">'
+             '<meta property="og:type" content="website"><meta property="og:site_name" content="ddaynote">'
+             f'<meta property="og:image" content="{SITE}/assets/og.png">'
+             '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+             '<meta name="twitter:card" content="summary_large_image">')
+
+
 def ga_tag():
     if not GA_ID or "X" in GA_ID:
         return ""
@@ -374,6 +383,7 @@ def build_manual_page(name, m, updated):
 <link rel="canonical" href="{esc(url)}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
+{HEAD_META}
 <script type="application/ld+json">{ld}</script>
 {ga_tag()}
 <style>{CSS}</style>
@@ -458,6 +468,7 @@ def build_round_page(name, m, existing, updated):
 <link rel="canonical" href="{esc(url)}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
+{HEAD_META}
 <script type="application/ld+json">{ld}</script>
 {ga_tag()}
 <style>{CSS}</style>
@@ -555,6 +566,7 @@ def build_pro_page(name, meta, rows, related, today, updated):
 <link rel="canonical" href="{esc(url)}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
+{HEAD_META}
 <script type="application/ld+json">{ld}</script>
 {ga_tag()}
 <style>{CSS}</style>
@@ -623,6 +635,7 @@ def build_hub_page(slug, label, grade, grades, rows, members, today, updated):
 <link rel="canonical" href="{esc(url)}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
+{HEAD_META}
 <script type="application/ld+json">{ld}</script>
 {ga_tag()}
 <style>{CSS}</style>
@@ -690,6 +703,7 @@ def build_page(name, q, info, schedules, related, today, updated):
 <link rel="canonical" href="{esc(url)}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
+{HEAD_META}
 <script type="application/ld+json">{ld}</script>
 {ga_tag()}
 <style>{CSS}</style>
@@ -757,7 +771,7 @@ def build_index(names, rates, updated, manual=None, pro=None, hubs=None, rounds=
     return f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{SITE}/qual/">{ga_tag()}<style>{INDEX_CSS}</style></head>
+<link rel="canonical" href="{SITE}/qual/">{HEAD_META}{ga_tag()}<style>{INDEX_CSS}</style></head>
 <body><div class="wrap">
 <div class="crumb"><a href="../">마감 캘린더</a> › 자격증</div>
 <h1><span>자격증별</span> 시험일정·합격률</h1>
