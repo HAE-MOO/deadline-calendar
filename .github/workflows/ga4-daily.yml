@@ -1,0 +1,32 @@
+# ddaynote.com 하루별 조회수(GA4)를 로그에만 찍는다. 커밋하지 않는다.
+# 정해진 시간에 돌지 않고, 쇼츠 대시보드 갱신 때 수동 실행(workflow_dispatch)으로만 돈다.
+name: ga4-daily
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write   # 구글 Workload Identity 연동(키 없이 로그인)에 필요
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests google-auth
+      - name: 구글 연결 (키 없이)
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
+      - name: 하루별 조회수
+        env:
+          GA4_PROPERTY_ID: ${{ vars.GA4_PROPERTY_ID }}
+        run: cd scripts && python ga4_daily.py
