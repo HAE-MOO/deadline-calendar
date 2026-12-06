@@ -1,41 +1,6 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "items": [
-  {
-   "date": "2026-11-30",
-   "time": "18:00",
-   "name": "문화누리카드 신규발급·재충전 마감",
-   "cat": "생활 지원",
-   "url": "https://www.mnuri.kr/main/main.do"
-  },
-  {
-   "date": "2026-11-30",
-   "time": "23:59",
-   "name": "슈프리마 채용연계형 인턴 서류 마감",
-   "cat": "채용 정보",
-   "url": ""
-  },
-  {
-   "date": "2026-12-02",
-   "time": "23:59",
-   "name": "현대퓨처넷 신입 채용 접수 마감",
-   "cat": "채용 정보",
-   "url": ""
-  },
-  {
-   "date": "2026-12-06",
-   "time": "",
-   "name": "OK금융그룹 채용형 인턴 접수 마감",
-   "cat": "채용 정보",
-   "url": ""
-  },
-  {
-   "date": "2026-12-06",
-   "time": "",
-   "name": "당근 프로덕트 빌더 인턴십 지원 마감",
-   "cat": "채용 정보",
-   "url": "https://careers.daangn.com/2027-product-builder-internship"
-  },
   {
    "date": "2026-12-08",
    "time": "18:00",
@@ -44,11 +9,39 @@
    "url": ""
   },
   {
+   "date": "2026-12-09",
+   "time": "23:59",
+   "name": "ITQ 2027년 제1회 정기시험 접수 마감",
+   "cat": "시험 일정",
+   "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/orgrcept/selectItemfx.do"
+  },
+  {
+   "date": "2026-12-10",
+   "time": "13:00",
+   "name": "토익 12월 13일 시험 특별추가 마감",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2523"
+  },
+  {
    "date": "2026-12-11",
    "time": "",
    "name": "컴활 실기 연내 접수 마감",
    "cat": "시험 일정",
    "url": ""
+  },
+  {
+   "date": "2026-12-13",
+   "time": "",
+   "name": "토익 정기시험일 (12월 13일)",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2523"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "10:00",
+   "name": "토익 12월 27일 시험 정기접수 마감",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2523"
   },
   {
    "date": "2026-12-15",
@@ -65,6 +58,13 @@
    "url": ""
   },
   {
+   "date": "2026-12-23",
+   "time": "13:00",
+   "name": "토익 12월 27일 시험 특별추가 마감",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2523"
+  },
+  {
    "date": "2026-12-25",
    "time": "",
    "name": "컴활 필기 연내 접수 마감",
@@ -72,11 +72,32 @@
    "url": ""
   },
   {
+   "date": "2026-12-27",
+   "time": "",
+   "name": "토익 정기시험일 (12월 27일)",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2523"
+  },
+  {
    "date": "2026-12-29",
    "time": "",
    "name": "컴활 필기 연내 마지막 시험일",
    "cat": "시험 일정",
    "url": ""
+  },
+  {
+   "date": "2026-12-30",
+   "time": "23:59",
+   "name": "ERP 정보관리사 2027년 1회 접수 마감",
+   "cat": "시험 일정",
+   "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/orgrcept/selectItemfx.do"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "23:59",
+   "name": "문화누리카드 2026 지원금 사용 마감",
+   "cat": "생활 지원",
+   "url": "https://www.mnuri.kr/useOfCard/useInfo.do"
   },
   {
    "date": "2026-12-31",
@@ -93,11 +114,46 @@
    "url": ""
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-04",
+   "time": "10:00",
+   "name": "토익 1월 16일 시험 정기접수 마감",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "",
+   "name": "ITQ 2027년 제1회 정기시험일",
+   "cat": "시험 일정",
+   "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/orgrcept/selectItemfx.do"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "13:00",
+   "name": "토익 1월 16일 시험 특별추가 마감",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
+  },
+  {
+   "date": "2027-01-13",
    "time": "23:59",
-   "name": "문화누리카드 2026 지원금 사용 마감",
-   "cat": "생활 지원",
-   "url": "https://www.mnuri.kr/useOfCard/useInfo.do"
+   "name": "ITQ 2027년 제2회 정기시험 접수 마감",
+   "cat": "시험 일정",
+   "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/orgrcept/selectItemfx.do"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "",
+   "name": "토익 정기시험일 (1월 16일)",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
+  },
+  {
+   "date": "2027-01-18",
+   "time": "10:00",
+   "name": "토익 1월 31일 시험 정기접수 마감",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
   },
   {
    "date": "2027-01-19",
@@ -107,6 +163,20 @@
    "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
   },
   {
+   "date": "2027-01-23",
+   "time": "",
+   "name": "ERP 정보관리사 2027년 1회 시험일",
+   "cat": "시험 일정",
+   "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/orgrcept/selectItemfx.do"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "13:00",
+   "name": "토익 1월 31일 시험 특별추가 마감",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
+  },
+  {
    "date": "2027-01-29",
    "time": "18:00",
    "name": "국가직 9급 공채 원서접수 마감",
@@ -114,11 +184,81 @@
    "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475"
   },
   {
+   "date": "2027-01-31",
+   "time": "",
+   "name": "토익 정기시험일 (1월 31일)",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
+  },
+  {
+   "date": "2027-02-01",
+   "time": "10:00",
+   "name": "토익 2월 14일 시험 정기접수 마감",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
+  },
+  {
+   "date": "2027-02-08",
+   "time": "10:00",
+   "name": "토익 2월 21일 시험 정기접수 마감",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
+  },
+  {
+   "date": "2027-02-13",
+   "time": "",
+   "name": "ITQ 2027년 제2회 정기시험일",
+   "cat": "시험 일정",
+   "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/orgrcept/selectItemfx.do"
+  },
+  {
    "date": "2027-02-13",
    "time": "",
    "name": "한능검 제82회 시험일",
    "cat": "시험 일정",
    "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
+  },
+  {
+   "date": "2027-02-14",
+   "time": "",
+   "name": "토익 정기시험일 (2월 14일)",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
+  },
+  {
+   "date": "2027-02-15",
+   "time": "10:00",
+   "name": "토익 2월 28일 시험 정기접수 마감",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
+  },
+  {
+   "date": "2027-02-18",
+   "time": "13:00",
+   "name": "토익 2월 21일 시험 특별추가 마감",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
+  },
+  {
+   "date": "2027-02-21",
+   "time": "",
+   "name": "토익 정기시험일 (2월 21일)",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
+  },
+  {
+   "date": "2027-02-25",
+   "time": "13:00",
+   "name": "토익 2월 28일 시험 특별추가 마감",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
+  },
+  {
+   "date": "2027-02-28",
+   "time": "",
+   "name": "토익 정기시험일 (2월 28일)",
+   "cat": "시험 일정",
+   "url": "https://www.toeicstory.co.kr/2623"
   },
   {
    "date": "2027-03-27",
