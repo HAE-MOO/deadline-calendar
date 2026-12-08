@@ -1,1 +1,36 @@
-[]
+[
+ {
+  "implYy": "2027",
+  "implSeq": 141,
+  "qualgbCd": "T",
+  "qualgbNm": "국가기술자격",
+  "description": "국가기술자격 기술사 (2027년도 제141회)",
+  "docRegStartDt": "20270124",
+  "docRegEndDt": "20270125",
+  "docExamStartDt": "20270130",
+  "docExamEndDt": "20270130",
+  "docPassDt": "20270317",
+  "pracRegStartDt": "",
+  "pracRegEndDt": "",
+  "pracExamStartDt": "",
+  "pracExamEndDt": "",
+  "pracPassDt": ""
+ },
+ {
+  "implYy": "2027",
+  "implSeq": 141,
+  "qualgbCd": "T",
+  "qualgbNm": "국가기술자격",
+  "description": "국가기술자격 기술사 (2027년도 제141회)",
+  "docRegStartDt": "20270105",
+  "docRegEndDt": "20270108",
+  "docExamStartDt": "20270130",
+  "docExamEndDt": "20270130",
+  "docPassDt": "20270317",
+  "pracRegStartDt": "",
+  "pracRegEndDt": "",
+  "pracExamStartDt": "",
+  "pracExamEndDt": "",
+  "pracPassDt": ""
+ }
+]
