@@ -1,41 +1,6 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "items": [
-  {
-   "date": "2026-12-08",
-   "time": "18:00",
-   "name": "전북 청년 일경험 2027 상반기 신청 마감",
-   "cat": "청년 정책",
-   "url": ""
-  },
-  {
-   "date": "2026-12-09",
-   "time": "23:59",
-   "name": "ITQ 2027년 제1회 정기시험 접수 마감",
-   "cat": "시험 일정",
-   "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/orgrcept/selectItemfx.do"
-  },
-  {
-   "date": "2026-12-10",
-   "time": "13:00",
-   "name": "토익 12월 13일 시험 특별추가 마감",
-   "cat": "시험 일정",
-   "url": "https://www.toeicstory.co.kr/2523"
-  },
-  {
-   "date": "2026-12-11",
-   "time": "",
-   "name": "컴활 실기 연내 접수 마감",
-   "cat": "시험 일정",
-   "url": ""
-  },
-  {
-   "date": "2026-12-13",
-   "time": "",
-   "name": "토익 정기시험일 (12월 13일)",
-   "cat": "시험 일정",
-   "url": "https://www.toeicstory.co.kr/2523"
-  },
   {
    "date": "2026-12-14",
    "time": "10:00",
@@ -44,18 +9,11 @@
    "url": "https://www.toeicstory.co.kr/2523"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-17",
    "time": "",
-   "name": "문화누리카드(9463-17XX) 온라인 재발급 마감",
+   "name": "근로장려금 상반기분 지급일",
    "cat": "생활 지원",
-   "url": "https://www.mcst.go.kr/kor/s_policy/subPolicy/cultureart/cultureart06.jsp"
-  },
-  {
-   "date": "2026-12-15",
-   "time": "",
-   "name": "컴활 실기 연내 마지막 시험일",
-   "cat": "시험 일정",
-   "url": ""
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148971068"
   },
   {
    "date": "2026-12-23",
@@ -65,13 +23,6 @@
    "url": "https://www.toeicstory.co.kr/2523"
   },
   {
-   "date": "2026-12-25",
-   "time": "",
-   "name": "컴활 필기 연내 접수 마감",
-   "cat": "시험 일정",
-   "url": ""
-  },
-  {
    "date": "2026-12-27",
    "time": "",
    "name": "토익 정기시험일 (12월 27일)",
@@ -79,39 +30,11 @@
    "url": "https://www.toeicstory.co.kr/2523"
   },
   {
-   "date": "2026-12-29",
-   "time": "",
-   "name": "컴활 필기 연내 마지막 시험일",
-   "cat": "시험 일정",
-   "url": ""
-  },
-  {
-   "date": "2026-12-30",
-   "time": "23:59",
-   "name": "ERP 정보관리사 2027년 1회 접수 마감",
-   "cat": "시험 일정",
-   "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/orgrcept/selectItemfx.do"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "23:59",
-   "name": "문화누리카드 2026 지원금 사용 마감",
-   "cat": "생활 지원",
-   "url": "https://www.mnuri.kr/useOfCard/useInfo.do"
-  },
-  {
    "date": "2026-12-31",
    "time": "",
-   "name": "SAP 쥴 스튜디오 무료 자격증 신청 마감",
+   "name": "2026 문화누리카드 사용 마감",
    "cat": "생활 지원",
-   "url": "http://learning.sap.com/teched"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "",
-   "name": "제미나이 대학생 1년 무료 신청 마감",
-   "cat": "생활 지원",
-   "url": ""
+   "url": "https://www.mcst.go.kr/kor/s_policy/subPolicy/cultureart/cultureart06.jsp?pTab=01"
   },
   {
    "date": "2027-01-04",
@@ -121,25 +44,11 @@
    "url": "https://www.toeicstory.co.kr/2623"
   },
   {
-   "date": "2027-01-09",
-   "time": "",
-   "name": "ITQ 2027년 제1회 정기시험일",
-   "cat": "시험 일정",
-   "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/orgrcept/selectItemfx.do"
-  },
-  {
    "date": "2027-01-13",
    "time": "13:00",
    "name": "토익 1월 16일 시험 특별추가 마감",
    "cat": "시험 일정",
    "url": "https://www.toeicstory.co.kr/2623"
-  },
-  {
-   "date": "2027-01-13",
-   "time": "23:59",
-   "name": "ITQ 2027년 제2회 정기시험 접수 마감",
-   "cat": "시험 일정",
-   "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/orgrcept/selectItemfx.do"
   },
   {
    "date": "2027-01-16",
@@ -156,20 +65,6 @@
    "url": "https://www.toeicstory.co.kr/2623"
   },
   {
-   "date": "2027-01-19",
-   "time": "17:00",
-   "name": "한능검 제82회 원서접수 마감",
-   "cat": "시험 일정",
-   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
-  },
-  {
-   "date": "2027-01-23",
-   "time": "",
-   "name": "ERP 정보관리사 2027년 1회 시험일",
-   "cat": "시험 일정",
-   "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/orgrcept/selectItemfx.do"
-  },
-  {
    "date": "2027-01-28",
    "time": "13:00",
    "name": "토익 1월 31일 시험 특별추가 마감",
@@ -179,8 +74,8 @@
   {
    "date": "2027-01-29",
    "time": "18:00",
-   "name": "국가직 9급 공채 원서접수 마감",
-   "cat": "채용 정보",
+   "name": "9급 국가공무원 공채 원서접수 마감",
+   "cat": "시험 일정",
    "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475"
   },
   {
@@ -203,20 +98,6 @@
    "name": "토익 2월 21일 시험 정기접수 마감",
    "cat": "시험 일정",
    "url": "https://www.toeicstory.co.kr/2623"
-  },
-  {
-   "date": "2027-02-13",
-   "time": "",
-   "name": "ITQ 2027년 제2회 정기시험일",
-   "cat": "시험 일정",
-   "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/orgrcept/selectItemfx.do"
-  },
-  {
-   "date": "2027-02-13",
-   "time": "",
-   "name": "한능검 제82회 시험일",
-   "cat": "시험 일정",
-   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
   },
   {
    "date": "2027-02-14",
@@ -261,67 +142,25 @@
    "url": "https://www.toeicstory.co.kr/2623"
   },
   {
-   "date": "2027-03-27",
-   "time": "",
-   "name": "국가직 9급 공채 필기시험일",
-   "cat": "채용 정보",
+   "date": "2027-03-08",
+   "time": "18:00",
+   "name": "5급 공채 원서접수 및 한국사 성적 인정 마감",
+   "cat": "시험 일정",
    "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475"
   },
   {
-   "date": "2027-04-27",
-   "time": "17:00",
-   "name": "한능검 제83회 원서접수 마감",
-   "cat": "시험 일정",
-   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
-  },
-  {
-   "date": "2027-05-23",
+   "date": "2027-03-27",
    "time": "",
-   "name": "한능검 제83회 시험일",
+   "name": "9급 국가공무원 공채 필기시험일",
    "cat": "시험 일정",
-   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
-  },
-  {
-   "date": "2027-07-13",
-   "time": "17:00",
-   "name": "한능검 제84회 원서접수 마감",
-   "cat": "시험 일정",
-   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
+   "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475"
   },
   {
    "date": "2027-07-16",
    "time": "18:00",
-   "name": "국가직 7급 공채 원서접수 마감",
-   "cat": "채용 정보",
+   "name": "7급 공채 원서접수 및 한국사 성적 인정 마감",
+   "cat": "시험 일정",
    "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975475"
-  },
-  {
-   "date": "2027-08-07",
-   "time": "",
-   "name": "한능검 제84회 시험일",
-   "cat": "시험 일정",
-   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
-  },
-  {
-   "date": "2027-10-16",
-   "time": "",
-   "name": "한능검 제85회 시험일",
-   "cat": "시험 일정",
-   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
-  },
-  {
-   "date": "2027-11-09",
-   "time": "17:00",
-   "name": "한능검 제86회 원서접수 마감",
-   "cat": "시험 일정",
-   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
-  },
-  {
-   "date": "2027-11-27",
-   "time": "",
-   "name": "한능검 제86회 시험일",
-   "cat": "시험 일정",
-   "url": "https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240&itemIndex=0&totalCount=128"
   }
  ]
 }
