@@ -1,0 +1,3341 @@
+{
+ "date": "2026-12-21",
+ "pages": [
+  "컴퓨터활용능력1급",
+  "컴퓨터활용능력2급",
+  "한국사능력검정시험",
+  "KBS한국어능력시험",
+  "ADsP",
+  "SQLD",
+  "공인중개사",
+  "사회복지사1급",
+  "세무사",
+  "공인노무사",
+  "주택관리사보",
+  "감정평가사",
+  "관세사",
+  "행정사",
+  "손해평가사",
+  "경비지도사",
+  "물류관리사",
+  "청소년상담사",
+  "소방시설관리사",
+  "변리사",
+  "지게차운전기능사",
+  "정보처리기사",
+  "산업안전기사",
+  "전기기사",
+  "전기기능사",
+  "한식조리기능사",
+  "미용사(일반)",
+  "굴착기운전기능사",
+  "제빵기능사",
+  "제과기능사",
+  "소방설비기사(전기분야)",
+  "미용사(피부)",
+  "산업안전산업기사",
+  "건설안전기사",
+  "위험물산업기사",
+  "전기산업기사",
+  "양식조리기능사",
+  "미용사(네일)",
+  "건축기사",
+  "소방설비기사(기계분야)",
+  "미용사(메이크업)",
+  "직업상담사2급",
+  "위험물기능사",
+  "프로그래밍기능사",
+  "조경기능사",
+  "건축도장기능사",
+  "자동차정비기능사",
+  "정보처리기능사",
+  "중식조리기능사",
+  "공조냉동기계기사",
+  "전산응용건축제도기능사",
+  "건축설비기사",
+  "컴퓨터그래픽스운용기능사",
+  "가스기능사",
+  "토목기사",
+  "사무자동화산업기사",
+  "승강기기능사",
+  "산업위생관리기사",
+  "전기공사기사",
+  "사회조사분석사2급",
+  "임상심리사2급",
+  "대기환경기사",
+  "피복아크용접기능사",
+  "일반기계기사",
+  "컴퓨터그래픽기능사",
+  "인간공학기사",
+  "방수기능사",
+  "일식조리기능사",
+  "식품안전기사",
+  "수질환경기사"
+ ],
+ "search_console": {
+  "start": "2026-11-21",
+  "end": "2026-12-18",
+  "by_page": [
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/"
+    ],
+    "clicks": 3,
+    "impressions": 799,
+    "ctr": 0.38,
+    "position": 9.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/사회복지사1급/"
+    ],
+    "clicks": 2,
+    "impressions": 8,
+    "ctr": 25.0,
+    "position": 2.9
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/변리사/"
+    ],
+    "clicks": 1,
+    "impressions": 38,
+    "ctr": 2.63,
+    "position": 11.1
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/소방설비기사(기계분야)/"
+    ],
+    "clicks": 1,
+    "impressions": 65,
+    "ctr": 1.54,
+    "position": 8.2
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/"
+    ],
+    "clicks": 1,
+    "impressions": 131,
+    "ctr": 0.76,
+    "position": 9.8
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/"
+    ],
+    "clicks": 0,
+    "impressions": 27,
+    "ctr": 0,
+    "position": 8.4
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/가스기능사/"
+    ],
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/공인노무사/"
+    ],
+    "clicks": 0,
+    "impressions": 10,
+    "ctr": 0,
+    "position": 10.6
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/공인중개사/"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 2
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/공조냉동기계기사/"
+    ],
+    "clicks": 0,
+    "impressions": 28,
+    "ctr": 0,
+    "position": 10.4
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/관세사/"
+    ],
+    "clicks": 0,
+    "impressions": 6,
+    "ctr": 0,
+    "position": 7.2
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/물류관리사/"
+    ],
+    "clicks": 0,
+    "impressions": 15,
+    "ctr": 0,
+    "position": 40.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/미용사(네일)/"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/사무자동화산업기사/"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 30
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/사회조사분석사2급/"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 8.7
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/산업안전기사/"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 38.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/세무사/"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 18.3
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/소방설비기사(기계분야)/"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/소방설비기사(전기분야)/"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/인간공학기사/"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/임상심리사2급/"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 22.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/전기산업기사/"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 11
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/전산응용건축제도기능사/"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/정보처리기능사/"
+    ],
+    "clicks": 0,
+    "impressions": 22,
+    "ctr": 0,
+    "position": 8.6
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/정보처리기사/"
+    ],
+    "clicks": 0,
+    "impressions": 54,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/주택관리사보/"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터그래픽스운용기능사/"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/토목기사/"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 12
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/한식조리기능사/"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 17
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/행정사/"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 14
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/"
+    ],
+    "clicks": 0,
+    "impressions": 503,
+    "ctr": 0,
+    "position": 9.8
+   }
+  ],
+  "by_query": [
+   {
+    "keys": [
+     "2027년 adsp"
+    ],
+    "clicks": 1,
+    "impressions": 3,
+    "ctr": 33.33,
+    "position": 9.3
+   },
+   {
+    "keys": [
+     "adsp 2027 시험일정"
+    ],
+    "clicks": 1,
+    "impressions": 123,
+    "ctr": 0.81,
+    "position": 9.1
+   },
+   {
+    "keys": [
+     "adsp 자격증 시험일정 2027"
+    ],
+    "clicks": 1,
+    "impressions": 27,
+    "ctr": 3.7,
+    "position": 8
+   },
+   {
+    "keys": [
+     "2026 변리사 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 9.6
+   },
+   {
+    "keys": [
+     "2026 컴활 1급 합격률"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "2026년 노무사 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 14
+   },
+   {
+    "keys": [
+     "2027 adsp 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 87,
+    "ctr": 0,
+    "position": 9.7
+   },
+   {
+    "keys": [
+     "2027 adsp 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 18,
+    "ctr": 0,
+    "position": 10.2
+   },
+   {
+    "keys": [
+     "2027 adsp 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   },
+   {
+    "keys": [
+     "2027 sqld"
+    ],
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "2027 sqld 시험"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
+     "2027 sqld 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "keys": [
+     "2027 sqld 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 58,
+    "ctr": 0,
+    "position": 8.7
+   },
+   {
+    "keys": [
+     "2027 sqld 일정"
+    ],
+    "clicks": 0,
+    "impressions": 12,
+    "ctr": 0,
+    "position": 7.1
+   },
+   {
+    "keys": [
+     "2027년 adsp 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 16,
+    "ctr": 0,
+    "position": 9.8
+   },
+   {
+    "keys": [
+     "2027년 sqld"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 8.5
+   },
+   {
+    "keys": [
+     "2027년 sqld 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 18,
+    "ctr": 0,
+    "position": 7.5
+   },
+   {
+    "keys": [
+     "27년 adsp"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "27년 adsp 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 13,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "keys": [
+     "27년 sqld 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 10.5
+   },
+   {
+    "keys": [
+     "adp 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 19.5
+   },
+   {
+    "keys": [
+     "adp 시험일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "keys": [
+     "adso 2027"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "adsp 2027"
+    ],
+    "clicks": 0,
+    "impressions": 18,
+    "ctr": 0,
+    "position": 10.6
+   },
+   {
+    "keys": [
+     "adsp 2027 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 9.7
+   },
+   {
+    "keys": [
+     "adsp 2027 일정"
+    ],
+    "clicks": 0,
+    "impressions": 25,
+    "ctr": 0,
+    "position": 9.6
+   },
+   {
+    "keys": [
+     "adsp 2027년 일정"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "adsp 27년"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 9.3
+   },
+   {
+    "keys": [
+     "adsp 27년 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 12,
+    "ctr": 0,
+    "position": 8.9
+   },
+   {
+    "keys": [
+     "adsp 27년 일정"
+    ],
+    "clicks": 0,
+    "impressions": 7,
+    "ctr": 0,
+    "position": 9.4
+   },
+   {
+    "keys": [
+     "adsp 결과 발표일"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 45
+   },
+   {
+    "keys": [
+     "adsp 시험 2027"
+    ],
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 10.2
+   },
+   {
+    "keys": [
+     "adsp 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 21
+   },
+   {
+    "keys": [
+     "adsp 시험 일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 24,
+    "ctr": 0,
+    "position": 10.6
+   },
+   {
+    "keys": [
+     "adsp 시험일"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
+     "adsp 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 18
+   },
+   {
+    "keys": [
+     "adsp 시험일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 236,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "keys": [
+     "adsp 시험장"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 64
+   },
+   {
+    "keys": [
+     "adsp 일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 31,
+    "ctr": 0,
+    "position": 8.8
+   },
+   {
+    "keys": [
+     "adsp 자격증 시험 일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "keys": [
+     "adsp 점수 발표"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
+    "keys": [
+     "adsp 합격 발표"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 47
+   },
+   {
+    "keys": [
+     "adsp2027"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 4.5
+   },
+   {
+    "keys": [
+     "adsp시험일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "sqld 2027"
+    ],
+    "clicks": 0,
+    "impressions": 42,
+    "ctr": 0,
+    "position": 8.4
+   },
+   {
+    "keys": [
+     "sqld 2027 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "keys": [
+     "sqld 2027 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 29,
+    "ctr": 0,
+    "position": 8.2
+   },
+   {
+    "keys": [
+     "sqld 2027 일정"
+    ],
+    "clicks": 0,
+    "impressions": 47,
+    "ctr": 0,
+    "position": 8.2
+   },
+   {
+    "keys": [
+     "sqld 2027년"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "sqld 2027년 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
+     "sqld 27년 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "keys": [
+     "sqld 결과 발표"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 66
+   },
+   {
+    "keys": [
+     "sqld 발표"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 90
+   },
+   {
+    "keys": [
+     "sqld 시험 2027"
+    ],
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 8.2
+   },
+   {
+    "keys": [
+     "sqld 시험 신청"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 55
+   },
+   {
+    "keys": [
+     "sqld 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 52.5
+   },
+   {
+    "keys": [
+     "sqld 시험 일정 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 48
+   },
+   {
+    "keys": [
+     "sqld 시험 일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 68,
+    "ctr": 0,
+    "position": 8.3
+   },
+   {
+    "keys": [
+     "sqld 시험 접수"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 57
+   },
+   {
+    "keys": [
+     "sqld 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 25.5
+   },
+   {
+    "keys": [
+     "sqld 시험일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 68,
+    "ctr": 0,
+    "position": 8.5
+   },
+   {
+    "keys": [
+     "sqld 일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 13.5
+   },
+   {
+    "keys": [
+     "sqld 일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "sqld 자격증 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 47
+   },
+   {
+    "keys": [
+     "sqld 자격증 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 73
+   },
+   {
+    "keys": [
+     "sqld 접수"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 49.5
+   },
+   {
+    "keys": [
+     "sqld 접수 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 14
+   },
+   {
+    "keys": [
+     "sqld 접수일"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "sqld 합격 발표"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 18
+   },
+   {
+    "keys": [
+     "sqld 합격자 발표"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 12
+   },
+   {
+    "keys": [
+     "sqld시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 12
+   },
+   {
+    "keys": [
+     "sqlp 시험일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "국가직 디데이"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "keys": [
+     "디자인데이"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "keys": [
+     "물류관리사 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 29.7
+   },
+   {
+    "keys": [
+     "변리사 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 83
+   },
+   {
+    "keys": [
+     "변리사 시험 접수"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 11
+   },
+   {
+    "keys": [
+     "변리사 접수"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "keys": [
+     "사무자동화산업기사 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 32
+   },
+   {
+    "keys": [
+     "사자산기 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 40
+   },
+   {
+    "keys": [
+     "산안기 필기 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 41
+   },
+   {
+    "keys": [
+     "산업안전기사 실기 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 42
+   },
+   {
+    "keys": [
+     "산업안전기사 합격률 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 29
+   },
+   {
+    "keys": [
+     "산업인력공단 노무사"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "소방설비사"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "정보처리 기능사 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 8.5
+   },
+   {
+    "keys": [
+     "정보처리기능사 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
+     "정보처리기능사 일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
+     "정보처리기사 실기 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 24
+   },
+   {
+    "keys": [
+     "주택관리사 시험 일정 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "keys": [
+     "컴퓨터활용능력 1급 시험일정 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 41
+   },
+   {
+    "keys": [
+     "컴활 1급 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 21
+   },
+   {
+    "keys": [
+     "컴활 1급 시험일정 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 22
+   },
+   {
+    "keys": [
+     "컴활 1급 실기 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 44
+   },
+   {
+    "keys": [
+     "컴활 1급 실기 합격률 2026"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "컴활 1급 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 26
+   },
+   {
+    "keys": [
+     "컴활 1급 필기 합격률"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   },
+   {
+    "keys": [
+     "컴활 1급 필기 합격률 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
+   },
+   {
+    "keys": [
+     "컴활 1급 합격률 2026"
+    ],
+    "clicks": 0,
+    "impressions": 15,
+    "ctr": 0,
+    "position": 9.3
+   },
+   {
+    "keys": [
+     "컴활 실기 1급 합격률"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 21
+   },
+   {
+    "keys": [
+     "컴활 필기 1급 합격률"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 10.5
+   },
+   {
+    "keys": [
+     "컴활 합격률 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "keys": [
+     "컴활1급 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 29.5
+   },
+   {
+    "keys": [
+     "토목 기사"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 24
+   },
+   {
+    "keys": [
+     "행정사 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 14
+   }
+  ],
+  "by_page_query": [
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "2027년 adsp"
+    ],
+    "clicks": 1,
+    "impressions": 3,
+    "ctr": 33.33,
+    "position": 9.3
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 2027 시험일정"
+    ],
+    "clicks": 1,
+    "impressions": 123,
+    "ctr": 0.81,
+    "position": 9.1
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 자격증 시험일정 2027"
+    ],
+    "clicks": 1,
+    "impressions": 27,
+    "ctr": 3.7,
+    "position": 8
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/",
+     "국가직 디데이"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/",
+     "디자인데이"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/공인노무사/",
+     "2026년 노무사 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 14
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/공인노무사/",
+     "산업인력공단 노무사"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/물류관리사/",
+     "물류관리사 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 29.7
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/변리사/",
+     "2026 변리사 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 9.6
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/변리사/",
+     "변리사 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 83
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/변리사/",
+     "변리사 시험 접수"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 11
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/변리사/",
+     "변리사 접수"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/사무자동화산업기사/",
+     "사무자동화산업기사 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 32
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/사무자동화산업기사/",
+     "사자산기 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 40
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/산업안전기사/",
+     "산안기 필기 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 41
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/산업안전기사/",
+     "산업안전기사 실기 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 42
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/산업안전기사/",
+     "산업안전기사 합격률 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 29
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/소방설비기사(기계분야)/",
+     "소방설비사"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/정보처리기능사/",
+     "정보처리 기능사 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 8.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/정보처리기능사/",
+     "정보처리기능사 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/정보처리기능사/",
+     "정보처리기능사 일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/정보처리기사/",
+     "정보처리기사 실기 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 24
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/주택관리사보/",
+     "주택관리사 시험 일정 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "2026 컴활 1급 합격률"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴퓨터활용능력 1급 시험일정 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 41
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴활 1급 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 21
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴활 1급 시험일정 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 22
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴활 1급 실기 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 44
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴활 1급 실기 합격률 2026"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴활 1급 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 26
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴활 1급 필기 합격률"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴활 1급 필기 합격률 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴활 1급 합격률 2026"
+    ],
+    "clicks": 0,
+    "impressions": 15,
+    "ctr": 0,
+    "position": 9.3
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴활 실기 1급 합격률"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 21
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴활 필기 1급 합격률"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 10.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴활 합격률 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/컴퓨터활용능력1급/",
+     "컴활1급 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 29.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/토목기사/",
+     "토목 기사"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 24
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/행정사/",
+     "행정사 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 14
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "2027 adsp 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 87,
+    "ctr": 0,
+    "position": 9.7
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "2027 adsp 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 18,
+    "ctr": 0,
+    "position": 10.2
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "2027 adsp 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 11
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "2027년 adsp 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 16,
+    "ctr": 0,
+    "position": 9.8
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "27년 adsp"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "27년 adsp 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 13,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adp 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 19.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adp 시험일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adso 2027"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 2027"
+    ],
+    "clicks": 0,
+    "impressions": 18,
+    "ctr": 0,
+    "position": 10.6
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 2027 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 9.7
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 2027 일정"
+    ],
+    "clicks": 0,
+    "impressions": 25,
+    "ctr": 0,
+    "position": 9.6
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 2027년 일정"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 27년"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 9.3
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 27년 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 12,
+    "ctr": 0,
+    "position": 8.9
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 27년 일정"
+    ],
+    "clicks": 0,
+    "impressions": 7,
+    "ctr": 0,
+    "position": 9.4
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 결과 발표일"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 45
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 시험 2027"
+    ],
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 10.2
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 21
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 시험 일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 24,
+    "ctr": 0,
+    "position": 10.6
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 시험일"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 18
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 시험일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 236,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 시험장"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 64
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 31,
+    "ctr": 0,
+    "position": 8.8
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 자격증 시험 일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 점수 발표"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp 합격 발표"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 47
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp2027"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 4.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/ADsP/",
+     "adsp시험일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "2027 sqld"
+    ],
+    "clicks": 0,
+    "impressions": 5,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "2027 sqld 시험"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "2027 sqld 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 3,
+    "ctr": 0,
+    "position": 7
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "2027 sqld 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 58,
+    "ctr": 0,
+    "position": 8.7
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "2027 sqld 일정"
+    ],
+    "clicks": 0,
+    "impressions": 12,
+    "ctr": 0,
+    "position": 7.1
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "2027년 sqld"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 8.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "2027년 sqld 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 18,
+    "ctr": 0,
+    "position": 7.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "27년 sqld 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 10.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 2027"
+    ],
+    "clicks": 0,
+    "impressions": 42,
+    "ctr": 0,
+    "position": 8.4
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 2027 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 2027 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 29,
+    "ctr": 0,
+    "position": 8.2
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 2027 일정"
+    ],
+    "clicks": 0,
+    "impressions": 47,
+    "ctr": 0,
+    "position": 8.2
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 2027년"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 9
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 2027년 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 27년 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 6
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 결과 발표"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 66
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 발표"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 90
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 시험 2027"
+    ],
+    "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 8.2
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 시험 신청"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 55
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 52.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 시험 일정 2026"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 48
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 시험 일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 68,
+    "ctr": 0,
+    "position": 8.3
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 시험 접수"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 57
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 25.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 시험일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 68,
+    "ctr": 0,
+    "position": 8.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 일정"
+    ],
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 13.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 자격증 시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 47
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 자격증 시험일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 73
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 접수"
+    ],
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 49.5
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 접수 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 14
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 접수일"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 합격 발표"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 18
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld 합격자 발표"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 12
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqld시험 일정"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 12
+   },
+   {
+    "keys": [
+     "https://ddaynote.com/qual/SQLD/",
+     "sqlp 시험일정 2027"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   }
+  ]
+ },
+ "analytics": {
+  "rows": [
+   {
+    "page": "/",
+    "views": 144,
+    "users": 137,
+    "avg_engage_sec": 3.4
+   },
+   {
+    "page": "/qual/사회복지사1급/",
+    "views": 10,
+    "users": 2,
+    "avg_engage_sec": 18.5
+   },
+   {
+    "page": "/qual/ADsP/",
+    "views": 4,
+    "users": 3,
+    "avg_engage_sec": 16.7
+   },
+   {
+    "page": "/privacy/",
+    "views": 3,
+    "users": 2,
+    "avg_engage_sec": 4.5
+   },
+   {
+    "page": "/qual/소방설비기사(기계분야)/",
+    "views": 2,
+    "users": 2,
+    "avg_engage_sec": 35.5
+   },
+   {
+    "page": "/qual/정보처리기사/",
+    "views": 2,
+    "users": 2,
+    "avg_engage_sec": 29.5
+   },
+   {
+    "page": "/qual/컴퓨터활용능력1급/",
+    "views": 2,
+    "users": 2,
+    "avg_engage_sec": 52.0
+   },
+   {
+    "page": "/qual/한국사능력검정시험/",
+    "views": 2,
+    "users": 2,
+    "avg_engage_sec": 0.0
+   },
+   {
+    "page": "/qual/",
+    "views": 1,
+    "users": 1,
+    "avg_engage_sec": 0.0
+   },
+   {
+    "page": "/qual/경비지도사/",
+    "views": 1,
+    "users": 1,
+    "avg_engage_sec": 8.0
+   },
+   {
+    "page": "/qual/공조냉동기계기사/",
+    "views": 1,
+    "users": 1,
+    "avg_engage_sec": 1.0
+   },
+   {
+    "page": "/qual/변리사/",
+    "views": 1,
+    "users": 1,
+    "avg_engage_sec": 1.0
+   }
+  ]
+ },
+ "naver": {
+  "exact": {
+   "컴퓨터활용능력2급": {
+    "monthly": 25030,
+    "comp": "높음"
+   },
+   "컴퓨터활용능력1급": {
+    "monthly": 10670,
+    "comp": "높음"
+   },
+   "컴퓨터활용능력2급시험일정": {
+    "monthly": 5630,
+    "comp": "높음"
+   },
+   "컴퓨터활용능력1급시험일정": {
+    "monthly": 1260,
+    "comp": "높음"
+   },
+   "한국사능력검정시험": {
+    "monthly": 111100,
+    "comp": "높음"
+   },
+   "KBS한국어능력시험": {
+    "monthly": 18490,
+    "comp": "중간"
+   },
+   "ADSP": {
+    "monthly": 46500,
+    "comp": "높음"
+   },
+   "ADSP시험일정": {
+    "monthly": 30580,
+    "comp": "높음"
+   },
+   "KBS한국어능력시험시험일정": {
+    "monthly": 70,
+    "comp": "높음"
+   },
+   "한국사능력검정시험시험일정": {
+    "monthly": 100,
+    "comp": "높음"
+   },
+   "SQLD": {
+    "monthly": 37100,
+    "comp": "높음"
+   },
+   "공인중개사": {
+    "monthly": 34080,
+    "comp": "높음"
+   },
+   "SQLD시험일정": {
+    "monthly": 13650,
+    "comp": "높음"
+   },
+   "공인중개사시험일정": {
+    "monthly": 8840,
+    "comp": "높음"
+   },
+   "사회복지사1급": {
+    "monthly": 46800,
+    "comp": "높음"
+   },
+   "세무사": {
+    "monthly": 35510,
+    "comp": "높음"
+   },
+   "공인노무사": {
+    "monthly": 10310,
+    "comp": "높음"
+   },
+   "세무사시험일정": {
+    "monthly": 4050,
+    "comp": "높음"
+   },
+   "공인노무사시험일정": {
+    "monthly": 690,
+    "comp": "높음"
+   },
+   "사회복지사1급시험일정": {
+    "monthly": 13610,
+    "comp": "높음"
+   },
+   "감정평가사시험일정": {
+    "monthly": 1070,
+    "comp": "높음"
+   },
+   "관세사": {
+    "monthly": 13320,
+    "comp": "높음"
+   },
+   "주택관리사보": {
+    "monthly": 3530,
+    "comp": "높음"
+   },
+   "감정평가사": {
+    "monthly": 38570,
+    "comp": "높음"
+   },
+   "주택관리사보시험일정": {
+    "monthly": 140,
+    "comp": "중간"
+   },
+   "손해평가사": {
+    "monthly": 21000,
+    "comp": "높음"
+   },
+   "행정사": {
+    "monthly": 22060,
+    "comp": "높음"
+   },
+   "손해평가사시험일정": {
+    "monthly": 2080,
+    "comp": "높음"
+   },
+   "행정사시험일정": {
+    "monthly": 1230,
+    "comp": "높음"
+   },
+   "관세사시험일정": {
+    "monthly": 510,
+    "comp": "높음"
+   },
+   "경비지도사": {
+    "monthly": 62280,
+    "comp": "중간"
+   },
+   "물류관리사": {
+    "monthly": 9870,
+    "comp": "높음"
+   },
+   "물류관리사시험일정": {
+    "monthly": 960,
+    "comp": "높음"
+   },
+   "경비지도사시험일정": {
+    "monthly": 1250,
+    "comp": "높음"
+   },
+   "청소년상담사": {
+    "monthly": 6990,
+    "comp": "높음"
+   },
+   "소방시설관리사": {
+    "monthly": 34680,
+    "comp": "높음"
+   },
+   "변리사": {
+    "monthly": 107760,
+    "comp": "중간"
+   },
+   "변리사시험일정": {
+    "monthly": 1230,
+    "comp": "중간"
+   },
+   "소방시설관리사시험일정": {
+    "monthly": 980,
+    "comp": "높음"
+   },
+   "청소년상담사시험일정": {
+    "monthly": 100,
+    "comp": "높음"
+   },
+   "정보처리기사": {
+    "monthly": 25750,
+    "comp": "높음"
+   },
+   "정보처리기사시험일정": {
+    "monthly": 5530,
+    "comp": "높음"
+   },
+   "지게차운전기능사": {
+    "monthly": 7250,
+    "comp": "높음"
+   },
+   "지게차운전기능사시험일정": {
+    "monthly": 670,
+    "comp": "높음"
+   },
+   "산업안전기사": {
+    "monthly": 68600,
+    "comp": "높음"
+   },
+   "전기기능사": {
+    "monthly": 33340,
+    "comp": "높음"
+   },
+   "전기기사": {
+    "monthly": 28740,
+    "comp": "높음"
+   },
+   "전기기능사시험일정": {
+    "monthly": 13370,
+    "comp": "높음"
+   },
+   "전기기사시험일정": {
+    "monthly": 3740,
+    "comp": "높음"
+   },
+   "산업안전기사시험일정": {
+    "monthly": 2670,
+    "comp": "높음"
+   },
+   "굴착기운전기능사": {
+    "monthly": 3330,
+    "comp": "높음"
+   },
+   "미용사(일반)": {
+    "monthly": 370,
+    "comp": "높음"
+   },
+   "한식조리기능사": {
+    "monthly": 9370,
+    "comp": "높음"
+   },
+   "미용사(일반)시험일정": {
+    "monthly": 10,
+    "comp": "낮음"
+   },
+   "한식조리기능사시험일정": {
+    "monthly": 170,
+    "comp": "중간"
+   },
+   "제빵기능사": {
+    "monthly": 3990,
+    "comp": "높음"
+   },
+   "제과기능사": {
+    "monthly": 2270,
+    "comp": "높음"
+   },
+   "굴착기운전기능사시험일정": {
+    "monthly": 40,
+    "comp": "중간"
+   },
+   "제과기능사시험일정": {
+    "monthly": 130,
+    "comp": "높음"
+   },
+   "제빵기능사시험일정": {
+    "monthly": 100,
+    "comp": "중간"
+   },
+   "산업안전산업기사": {
+    "monthly": 18000,
+    "comp": "높음"
+   },
+   "미용사(피부)": {
+    "monthly": 320,
+    "comp": "높음"
+   },
+   "미용사(피부)시험일정": {
+    "monthly": 10,
+    "comp": "낮음"
+   },
+   "소방설비기사(전기분야)": {
+    "monthly": 130,
+    "comp": "높음"
+   },
+   "소방설비기사(전기분야)시험일정": {
+    "monthly": 10,
+    "comp": "높음"
+   },
+   "건설안전기사": {
+    "monthly": 12890,
+    "comp": "높음"
+   },
+   "위험물산업기사": {
+    "monthly": 15560,
+    "comp": "높음"
+   },
+   "건설안전기사시험일정": {
+    "monthly": 2990,
+    "comp": "높음"
+   },
+   "위험물산업기사시험일정": {
+    "monthly": 1260,
+    "comp": "높음"
+   },
+   "산업안전산업기사시험일정": {
+    "monthly": 1830,
+    "comp": "높음"
+   },
+   "전기산업기사": {
+    "monthly": 10610,
+    "comp": "높음"
+   },
+   "전기산업기사시험일정": {
+    "monthly": 480,
+    "comp": "높음"
+   },
+   "미용사(네일)": {
+    "monthly": 200,
+    "comp": "높음"
+   },
+   "양식조리기능사": {
+    "monthly": 2700,
+    "comp": "높음"
+   },
+   "양식조리기능사시험일정": {
+    "monthly": 50,
+    "comp": "높음"
+   },
+   "건축기사": {
+    "monthly": 7430,
+    "comp": "높음"
+   },
+   "건축기사시험일정": {
+    "monthly": 3420,
+    "comp": "높음"
+   },
+   "미용사(네일)시험일정": {
+    "monthly": 10,
+    "comp": "낮음"
+   },
+   "소방설비기사(기계분야)": {
+    "monthly": 110,
+    "comp": "높음"
+   },
+   "소방설비기사(기계분야)시험일정": {
+    "monthly": 10,
+    "comp": "높음"
+   },
+   "직업상담사2급": {
+    "monthly": 25490,
+    "comp": "높음"
+   },
+   "직업상담사2급시험일정": {
+    "monthly": 3200,
+    "comp": "높음"
+   },
+   "위험물기능사": {
+    "monthly": 13800,
+    "comp": "높음"
+   },
+   "미용사(메이크업)": {
+    "monthly": 140,
+    "comp": "높음"
+   },
+   "미용사(메이크업)시험일정": {
+    "monthly": 10,
+    "comp": "낮음"
+   },
+   "조경기능사시험일정": {
+    "monthly": 2650,
+    "comp": "높음"
+   },
+   "위험물기능사시험일정": {
+    "monthly": 1620,
+    "comp": "높음"
+   },
+   "조경기능사": {
+    "monthly": 11670,
+    "comp": "높음"
+   },
+   "프로그래밍기능사": {
+    "monthly": 3420,
+    "comp": "높음"
+   },
+   "프로그래밍기능사시험일정": {
+    "monthly": 50,
+    "comp": "중간"
+   },
+   "건축도장기능사": {
+    "monthly": 6700,
+    "comp": "높음"
+   },
+   "건축도장기능사시험일정": {
+    "monthly": 1070,
+    "comp": "높음"
+   },
+   "자동차정비기능사": {
+    "monthly": 6230,
+    "comp": "높음"
+   },
+   "정보처리기능사": {
+    "monthly": 5880,
+    "comp": "높음"
+   },
+   "자동차정비기능사시험일정": {
+    "monthly": 860,
+    "comp": "높음"
+   },
+   "공조냉동기계기사": {
+    "monthly": 11410,
+    "comp": "높음"
+   },
+   "공조냉동기계기사시험일정": {
+    "monthly": 250,
+    "comp": "높음"
+   },
+   "정보처리기능사시험일정": {
+    "monthly": 150,
+    "comp": "높음"
+   },
+   "중식조리기능사": {
+    "monthly": 650,
+    "comp": "높음"
+   },
+   "중식조리기능사시험일정": {
+    "monthly": 10,
+    "comp": "높음"
+   },
+   "전산응용건축제도기능사": {
+    "monthly": 2580,
+    "comp": "높음"
+   },
+   "건축설비기사": {
+    "monthly": 5830,
+    "comp": "높음"
+   },
+   "컴퓨터그래픽스운용기능사": {
+    "monthly": 880,
+    "comp": "높음"
+   },
+   "건축설비기사시험일정": {
+    "monthly": 690,
+    "comp": "높음"
+   },
+   "전산응용건축제도기능사시험일정": {
+    "monthly": 320,
+    "comp": "높음"
+   },
+   "토목기사": {
+    "monthly": 6010,
+    "comp": "높음"
+   },
+   "가스기능사": {
+    "monthly": 6220,
+    "comp": "높음"
+   },
+   "토목기사시험일정": {
+    "monthly": 2190,
+    "comp": "높음"
+   },
+   "가스기능사시험일정": {
+    "monthly": 760,
+    "comp": "높음"
+   },
+   "컴퓨터그래픽스운용기능사시험일정": {
+    "monthly": 10,
+    "comp": "높음"
+   },
+   "사무자동화산업기사": {
+    "monthly": 9360,
+    "comp": "높음"
+   },
+   "승강기기능사": {
+    "monthly": 4640,
+    "comp": "높음"
+   },
+   "사무자동화산업기사시험일정": {
+    "monthly": 820,
+    "comp": "높음"
+   },
+   "승강기기능사시험일정": {
+    "monthly": 220,
+    "comp": "중간"
+   },
+   "산업위생관리기사": {
+    "monthly": 13810,
+    "comp": "높음"
+   },
+   "사회조사분석사2급": {
+    "monthly": 7980,
+    "comp": "높음"
+   },
+   "전기공사기사": {
+    "monthly": 3480,
+    "comp": "높음"
+   },
+   "사회조사분석사2급시험일정": {
+    "monthly": 1060,
+    "comp": "높음"
+   },
+   "전기공사기사시험일정": {
+    "monthly": 80,
+    "comp": "중간"
+   },
+   "산업위생관리기사시험일정": {
+    "monthly": 1220,
+    "comp": "높음"
+   },
+   "임상심리사2급": {
+    "monthly": 7960,
+    "comp": "높음"
+   },
+   "대기환경기사": {
+    "monthly": 3700,
+    "comp": "높음"
+   },
+   "임상심리사2급시험일정": {
+    "monthly": 1270,
+    "comp": "높음"
+   },
+   "대기환경기사시험일정": {
+    "monthly": 80,
+    "comp": "높음"
+   },
+   "피복아크용접기능사": {
+    "monthly": 1000,
+    "comp": "높음"
+   },
+   "컴퓨터그래픽기능사": {
+    "monthly": 2920,
+    "comp": "높음"
+   },
+   "일반기계기사": {
+    "monthly": 5510,
+    "comp": "높음"
+   },
+   "일반기계기사시험일정": {
+    "monthly": 120,
+    "comp": "중간"
+   },
+   "컴퓨터그래픽기능사시험일정": {
+    "monthly": 90,
+    "comp": "중간"
+   },
+   "피복아크용접기능사시험일정": {
+    "monthly": 25,
+    "comp": "높음"
+   },
+   "인간공학기사": {
+    "monthly": 5170,
+    "comp": "높음"
+   },
+   "방수기능사": {
+    "monthly": 4420,
+    "comp": "높음"
+   },
+   "방수기능사시험일정": {
+    "monthly": 820,
+    "comp": "높음"
+   },
+   "인간공학기사시험일정": {
+    "monthly": 270,
+    "comp": "높음"
+   },
+   "일식조리기능사": {
+    "monthly": 1110,
+    "comp": "높음"
+   },
+   "수질환경기사": {
+    "monthly": 3970,
+    "comp": "높음"
+   },
+   "식품안전기사": {
+    "monthly": 4200,
+    "comp": "높음"
+   },
+   "수질환경기사시험일정": {
+    "monthly": 50,
+    "comp": "높음"
+   },
+   "식품안전기사시험일정": {
+    "monthly": 110,
+    "comp": "중간"
+   },
+   "일식조리기능사시험일정": {
+    "monthly": 15,
+    "comp": "높음"
+   },
+   "기사시험일정": {
+    "monthly": 12010,
+    "comp": "높음"
+   },
+   "기능사시험일정": {
+    "monthly": 7180,
+    "comp": "높음"
+   },
+   "산업기사시험일정": {
+    "monthly": 4400,
+    "comp": "높음"
+   },
+   "기술사시험일정": {
+    "monthly": 2850,
+    "comp": "높음"
+   },
+   "기능장시험일정": {
+    "monthly": 1550,
+    "comp": "중간"
+   }
+  },
+  "related": {
+   "한능검시험일정": {
+    "monthly": 68270,
+    "comp": "높음"
+   },
+   "운전면허필기시험": {
+    "monthly": 68020,
+    "comp": "높음"
+   },
+   "토익시험일정": {
+    "monthly": 55500,
+    "comp": "높음"
+   },
+   "컴활시험일정": {
+    "monthly": 47710,
+    "comp": "높음"
+   },
+   "운전면허기능시험": {
+    "monthly": 40640,
+    "comp": "높음"
+   },
+   "한국사시험일정": {
+    "monthly": 39320,
+    "comp": "높음"
+   },
+   "요양보호사시험": {
+    "monthly": 33040,
+    "comp": "높음"
+   },
+   "한국세무사회자격시험": {
+    "monthly": 31200,
+    "comp": "높음"
+   },
+   "9급공무원시험": {
+    "monthly": 30930,
+    "comp": "높음"
+   },
+   "ADSP시험일정": {
+    "monthly": 30580,
+    "comp": "높음"
+   },
+   "공인중개사시험": {
+    "monthly": 28520,
+    "comp": "높음"
+   },
+   "한국어능력시험": {
+    "monthly": 20640,
+    "comp": "높음"
+   },
+   "한국사능력시험": {
+    "monthly": 18540,
+    "comp": "높음"
+   },
+   "KBS한국어능력시험": {
+    "monthly": 18490,
+    "comp": "중간"
+   },
+   "사회복지사1급시험": {
+    "monthly": 15340,
+    "comp": "높음"
+   },
+   "한국사능력검정시험일정": {
+    "monthly": 15330,
+    "comp": "높음"
+   },
+   "한국사검정능력시험": {
+    "monthly": 15120,
+    "comp": "높음"
+   },
+   "사회복지사1급시험일정": {
+    "monthly": 13610,
+    "comp": "높음"
+   },
+   "전기기능사시험일정": {
+    "monthly": 13370,
+    "comp": "높음"
+   },
+   "운전면허필기시험문제": {
+    "monthly": 13240,
+    "comp": "높음"
+   },
+   "토익시험접수": {
+    "monthly": 12690,
+    "comp": "높음"
+   },
+   "기사시험일정": {
+    "monthly": 12010,
+    "comp": "높음"
+   },
+   "한국사시험": {
+    "monthly": 11500,
+    "comp": "높음"
+   },
+   "세무사시험": {
+    "monthly": 11140,
+    "comp": "높음"
+   },
+   "9급공무원시험과목": {
+    "monthly": 11050,
+    "comp": "높음"
+   },
+   "소방공무원시험": {
+    "monthly": 10910,
+    "comp": "높음"
+   },
+   "컴활2급시험일정": {
+    "monthly": 10240,
+    "comp": "높음"
+   },
+   "회계사시험": {
+    "monthly": 8210,
+    "comp": "높음"
+   },
+   "산업안전기사합격률": {
+    "monthly": 7590,
+    "comp": "높음"
+   },
+   "AT자격시험": {
+    "monthly": 7490,
+    "comp": "중간"
+   },
+   "한국사능력시험일정": {
+    "monthly": 7390,
+    "comp": "높음"
+   },
+   "기능사시험일정": {
+    "monthly": 7180,
+    "comp": "높음"
+   },
+   "주택관리사시험과목": {
+    "monthly": 6990,
+    "comp": "높음"
+   },
+   "노무사시험": {
+    "monthly": 6950,
+    "comp": "높음"
+   },
+   "감정평가사시험": {
+    "monthly": 6880,
+    "comp": "높음"
+   },
+   "컴퓨터활용능력시험일정": {
+    "monthly": 6790,
+    "comp": "높음"
+   },
+   "공인중개사합격률": {
+    "monthly": 6640,
+    "comp": "중간"
+   },
+   "컴퓨터활용능력시험": {
+    "monthly": 6580,
+    "comp": "높음"
+   },
+   "행정사시험": {
+    "monthly": 6450,
+    "comp": "높음"
+   },
+   "ITQ시험일정": {
+    "monthly": 5780,
+    "comp": "높음"
+   },
+   "컴활2급필기시험일정": {
+    "monthly": 5720,
+    "comp": "높음"
+   },
+   "컴퓨터활용능력2급시험일정": {
+    "monthly": 5630,
+    "comp": "높음"
+   },
+   "정보처리기사시험일정": {
+    "monthly": 5530,
+    "comp": "높음"
+   },
+   "공인회계사시험": {
+    "monthly": 5430,
+    "comp": "높음"
+   },
+   "경비지도사시험": {
+    "monthly": 5180,
+    "comp": "높음"
+   },
+   "9급공무원시험일정": {
+    "monthly": 4890,
+    "comp": "높음"
+   },
+   "주택관리사시험": {
+    "monthly": 4840,
+    "comp": "높음"
+   },
+   "산업기사시험일정": {
+    "monthly": 4400,
+    "comp": "높음"
+   },
+   "군무원시험": {
+    "monthly": 4210,
+    "comp": "높음"
+   },
+   "컴활시험": {
+    "monthly": 4130,
+    "comp": "높음"
+   },
+   "KBS한국어시험": {
+    "monthly": 4120,
+    "comp": "높음"
+   },
+   "전기기사시험일정": {
+    "monthly": 3740,
+    "comp": "높음"
+   },
+   "변리사시험": {
+    "monthly": 3720,
+    "comp": "중간"
+   },
+   "전기기사합격률": {
+    "monthly": 3720,
+    "comp": "높음"
+   },
+   "노무사시험일정": {
+    "monthly": 3660,
+    "comp": "높음"
+   },
+   "한능검일정": {
+    "monthly": 3630,
+    "comp": "높음"
+   },
+   "경찰공무원시험일정": {
+    "monthly": 3550,
+    "comp": "높음"
+   },
+   "실용글쓰기시험일정": {
+    "monthly": 3480,
+    "comp": "중간"
+   },
+   "건축기사시험일정": {
+    "monthly": 3420,
+    "comp": "높음"
+   },
+   "공무원시험일정": {
+    "monthly": 3410,
+    "comp": "높음"
+   },
+   "전기기능사실기합격률": {
+    "monthly": 3300,
+    "comp": "높음"
+   },
+   "산업안전기사시험": {
+    "monthly": 3290,
+    "comp": "높음"
+   },
+   "직업상담사2급시험일정": {
+    "monthly": 3200,
+    "comp": "높음"
+   },
+   "경찰간부시험": {
+    "monthly": 3140,
+    "comp": "높음"
+   },
+   "무역영어시험일정": {
+    "monthly": 3130,
+    "comp": "높음"
+   },
+   "건설안전기사시험일정": {
+    "monthly": 2990,
+    "comp": "높음"
+   },
+   "기술사시험일정": {
+    "monthly": 2850,
+    "comp": "높음"
+   },
+   "소방시설관리사합격률": {
+    "monthly": 2770,
+    "comp": "높음"
+   },
+   "산업안전기사시험일정": {
+    "monthly": 2670,
+    "comp": "높음"
+   },
+   "조경기능사시험일정": {
+    "monthly": 2650,
+    "comp": "높음"
+   },
+   "관세사시험": {
+    "monthly": 2600,
+    "comp": "높음"
+   },
+   "한국사검정시험": {
+    "monthly": 2580,
+    "comp": "높음"
+   },
+   "소방간부후보생시험": {
+    "monthly": 2580,
+    "comp": "높음"
+   },
+   "유통관리사시험일정": {
+    "monthly": 2450,
+    "comp": "높음"
+   },
+   "국제무역사1급시험일정": {
+    "monthly": 2420,
+    "comp": "높음"
+   },
+   "법무사시험과목": {
+    "monthly": 2370,
+    "comp": "높음"
+   },
+   "ITQ시험": {
+    "monthly": 2370,
+    "comp": "높음"
+   },
+   "공인중개사시험난이도": {
+    "monthly": 2350,
+    "comp": "높음"
+   },
+   "한국사능력검정시험기출문제": {
+    "monthly": 2330,
+    "comp": "높음"
+   },
+   "공인노무사시험": {
+    "monthly": 2320,
+    "comp": "높음"
+   }
+  }
+ }
+}
